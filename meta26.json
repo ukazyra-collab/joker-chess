@@ -1,0 +1,65 @@
+{
+ "P3VR": {
+  "title": "Three pawns against a whole rook. Who wins? #shorts",
+  "desc": "Three connected pawns on the sixth row beat the rook here: 1.b7 Rb8 2.a7 Rxb7 3.a8=Q+ and White wins. Stockfish rates the start position as winning for White whatever Black does.\n\nWould you rather have the pawns or the rook?\n\n#chess #chessendgame #chesspuzzle",
+  "tags": "chess, chess shorts, chess endgame, pawns vs rook, promotion, chess puzzle, chess tips",
+  "ig": "Three pawns against a whole rook. Who wins? Would you rather have the pawns or the rook?\n\n#chess #chessendgame #chesspuzzle #promotion #chesstips",
+  "slot_dubai": "2026-11-30 now",
+  "yt_slot_dubai": "2026-11-30 now",
+  "voice": "kokoro am_michael"
+ },
+ "R5FD": {
+  "title": "Repeat the same position five times, and the game is over #shorts",
+  "desc": "Three times, and either player may claim a draw. Five times, and the game is drawn at once, even if nobody claims it (FIDE Laws of Chess, article 9.6.1).\n\nDid you know the five-times rule?\n\n#chess #chessrules #chessfacts",
+  "tags": "chess, chess shorts, chess rules, threefold repetition, fivefold repetition, draw, chess facts",
+  "ig": "Repeat the same position five times, and the game is over. Did you know the five-times rule?\n\n#chess #chessrules #chessfacts #draw #chessforbeginners",
+  "slot_dubai": "2026-11-30 15:45",
+  "yt_slot_dubai": "2026-11-30 15:45",
+  "voice": "kokoro am_michael"
+ },
+ "KSQB": {
+  "title": "This king is inside the pawn's square, and he still can't catch it #shorts",
+  "desc": "The rule of the square: if the king can step into the square drawn from the pawn to the last row, he catches the pawn. But a pawn on its first square can jump two, so its square starts one row higher. After 1.h4 the king on b4 is one step too late: 1...Kc5 2.h5 Kd6 3.h6 Ke7 4.h7 Kf7 5.h8=Q. With the king on c3 it would be a draw.\n\nDid you know this exception?\n\n#chess #chessendgame #pawnendgame",
+  "tags": "chess, chess shorts, rule of the square, pawn endgame, chess endgame, king and pawn, chess tips",
+  "ig": "This king is inside the pawn's square, and he still can't catch it. Did you know this exception?\n\n#chess #chessendgame #pawnendgame #chesstips #chessrules",
+  "slot_dubai": "2026-11-30 17:45",
+  "yt_slot_dubai": "2026-11-30 17:45",
+  "voice": "kokoro am_michael"
+ },
+ "QFRK": {
+  "title": "Black made a new queen, and two moves later it's gone #shorts",
+  "desc": "1...b1=Q 2.Nc3+ forks the king on a2 and the new queen on b1. The king has to step away, and 3.Nxb1 takes the queen.\n\nDid you see the fork?\n\n#chess #chesstactics #knightfork",
+  "tags": "chess, chess shorts, knight fork, chess tactics, promotion, chess puzzle, chess tricks",
+  "ig": "Black just made a new queen, and two moves later it's gone. Did you see the fork?\n\n#chess #chesstactics #knightfork #chesspuzzle #chesstricks",
+  "slot_dubai": "2026-11-30 19:45",
+  "yt_slot_dubai": "2026-11-30 19:45",
+  "voice": "kokoro am_michael"
+ },
+ "DSAT": {
+  "title": "The bishop takes a pawn, and Black loses his queen #shorts",
+  "desc": "1.Bxh7+ is a discovered attack: the bishop gives check, and the rook on e1 now hits the queen on e8. Black has to answer the check, and 2.Rxe8 wins the queen.\n\nDid you know what this is called?\n\n#chess #chesstactics #discoveredattack",
+  "tags": "chess, chess shorts, discovered attack, chess tactics, chess tricks, chess puzzle, chess for beginners",
+  "ig": "The bishop takes a pawn, and Black loses his queen. What is this called? Did you know what this is called?\n\n#chess #chesstactics #discoveredattack #chesstricks #chesspuzzle",
+  "slot_dubai": "2026-11-30 21:45",
+  "yt_slot_dubai": "2026-11-30 21:45",
+  "voice": "kokoro am_michael"
+ },
+ "B14P": {
+  "title": "How many bishops fit on the board without attacking each other? #shorts",
+  "desc": "Fourteen. Fill the whole first row with eight bishops, then the last row without its two corners, because a8 and h8 sit on the long diagonals and would attack a bishop on h1 or a1.\n\nDid you guess 14?\n\n#chess #chesspuzzle #chessfacts",
+  "tags": "chess, chess shorts, chess puzzle, bishops, chess math, chess facts, chess brain teaser",
+  "ig": "How many bishops can stand on the board without attacking each other? Did you guess 14?\n\n#chess #chesspuzzle #chessfacts #chessmath #brainteaser",
+  "slot_dubai": "2026-11-30 23:45",
+  "yt_slot_dubai": "2026-12-01 06:45",
+  "voice": "kokoro am_michael"
+ },
+ "KNB2": {
+  "title": "This knight needs four moves to reach the square next to it #shorts",
+  "desc": "A knight on a1 can only jump to b3 or c2. The shortest way to b2 is four moves, for example a1-c2-e1-d3-b2. The corner is the worst square for a knight.\n\nDid you know this?\n\n#chess #chesspuzzle #chessfacts",
+  "tags": "chess, chess shorts, knight moves, chess puzzle, chess facts, knight, chess for beginners",
+  "ig": "This knight needs four moves to reach the square right next to it. Did you know this?\n\n#chess #chesspuzzle #chessfacts #knight #chessforbeginners",
+  "slot_dubai": "2026-12-01 01:45",
+  "yt_slot_dubai": "2026-12-01 08:45",
+  "voice": "kokoro am_michael"
+ }
+}
