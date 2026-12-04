@@ -1,0 +1,51 @@
+{
+ "R2VQ": {
+  "title": "Two rooks against a queen. White to move. Who wins? #shorts",
+  "desc": "1.Rc1+ is the only win: the rook on b2 guards the second row, so the king can't step up, and the queen has to block on e1. 2.Rxe1#. Every other White move draws (tablebase).\n\nDid you find the check?\n\n#chess #chessendgame #checkmate",
+  "tags": "chess, chess shorts, chess endgame, rook vs queen, checkmate, chess tactics, chess puzzle",
+  "ig": "Two rooks against a queen. White to move. Who wins? Did you find the check?\n\n#chess #chessendgame #checkmate #chesstactics #chesstips",
+  "slot_dubai": "2026-12-07 02:45"
+ },
+ "OCB2": {
+  "title": "Two pawns up. White to move. Who wins? #shorts",
+  "desc": "Bishops of opposite colours: the black bishop pins the e-pawn and guards f6. 1.f6+ Bxf6 2.exf6+ Kxf6, and a lone bishop can't mate. Two pawns up, and every White move draws (tablebase).\n\nDid you guess right?\n\n#chess #chessendgame #bishop",
+  "tags": "chess, chess shorts, opposite colored bishops, chess endgame, draw, chess tips, chess facts",
+  "ig": "Two pawns up. White to move. Who wins? Did you guess right?\n\n#chess #chessendgame #bishop #chesstips #chessfacts",
+  "slot_dubai": "2026-12-07 08:45"
+ },
+ "SMQ2": {
+  "title": "Two queens and a rook against a knight. Black to move. Who wins? #shorts",
+  "desc": "1...Nf2#. The white king is boxed in by his own rook on g1 and his pawns on g2 and h2, and nothing can take the knight on f2: smothered mate.\n\nDid you see it?\n\n#chess #smotheredmate #checkmate",
+  "tags": "chess, chess shorts, smothered mate, checkmate, chess tactics, knight, chess puzzle",
+  "ig": "Two queens and a rook against a knight. Black to move. Who wins? Did you see it?\n\n#chess #smotheredmate #checkmate #chesstactics #chesspuzzle",
+  "slot_dubai": "2026-12-07 10:45"
+ },
+ "LGLM": {
+  "title": "Black takes White's queen. Two moves later, Black is mated. #shorts",
+  "desc": "Legal's mate: 1.e4 e5 2.Nf3 d6 3.Bc4 Bg4 4.Nc3 g6? 5.Nxe5! Bxd1? 6.Bxf7+ Ke7 7.Nd5#. After 5...dxe5 6.Qxg4 White is simply a pawn up.\n\nHave you ever fallen for it?\n\n#chess #chesstraps #checkmate",
+  "tags": "chess, chess shorts, chess traps, legal trap, checkmate, chess openings, chess tactics",
+  "ig": "Black takes White's queen. Two moves later, Black is mated. Have you ever fallen for it?\n\n#chess #chesstraps #checkmate #chessopenings #chesstactics",
+  "slot_dubai": "2026-12-07 12:45"
+ },
+ "RVBD": {
+  "title": "A whole rook against a bishop. White to move. Who wins? #shorts",
+  "desc": "1.Ra8 pins the bishop, and Black has no move at all: stalemate. The king sits in the corner the bishop can shield, and every White move draws (tablebase).\n\nDid you guess right?\n\n#chess #stalemate #chessendgame",
+  "tags": "chess, chess shorts, stalemate, chess endgame, rook vs bishop, chess tips, chess facts",
+  "ig": "A whole rook against a bishop. White to move. Who wins? Did you guess right?\n\n#chess #stalemate #chessendgame #chesstips #chessfacts",
+  "slot_dubai": "2026-12-07 14:45"
+ },
+ "SCBD": {
+  "title": "Both sides still have a bishop. Is the game already over? #shorts",
+  "desc": "King and bishop against king and bishop, both bishops on light squares: no checkmate is possible by any series of legal moves, so the game is drawn at once. The FIDE Laws call it a dead position.\n\nDid you know this rule?\n\n#chess #chessrules #chessfacts",
+  "tags": "chess, chess shorts, chess rules, draw, dead position, chess facts, chess tips",
+  "ig": "Both sides still have a bishop. Is the game already over? Did you know this rule?\n\n#chess #chessrules #chessfacts #draw #chesstips",
+  "slot_dubai": "2026-12-07 16:45"
+ },
+ "BLSG": {
+  "title": "Play this as Black, and a greedy opponent is mated by move seven. #shorts",
+  "desc": "The Blackburne Shilling Gambit: 1.e4 e5 2.Nf3 Nc6 3.Bc4 Nd4 4.Nxe5? Qg5! 5.Nxf7? Qxg2 6.Rf1 Qxe4+ 7.Be2 Nf3#. Against a calm 4.Nxd4 Black's opening is simply bad.\n\nWould you take the pawn?\n\n#chess #chesstraps #chessopenings",
+  "tags": "chess, chess shorts, chess traps, chess openings, checkmate, blackburne shilling gambit, chess tactics",
+  "ig": "Play this as Black, and a greedy opponent is mated by move seven. Would you take the pawn?\n\n#chess #chesstraps #chessopenings #checkmate #chesstactics",
+  "slot_dubai": "2026-12-07 18:45"
+ }
+}
