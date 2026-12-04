@@ -1,0 +1,72 @@
+{
+ "P3VB": {
+  "title": "Three pawns against a bishop. White to move. Who wins? #shorts",
+  "desc": "The bishop moves only on dark squares, and the e- and g-pawns become queens on light squares (e8 and g8). 1.e6 Kc3 2.f6 Bb2 3.e7 Kd4 4.f7 Ba3 5.e8=Q, and White wins.\n\nDid you guess right?\n\n#chess #chessendgame #chesstips",
+  "tags": "chess, chess shorts, chess endgame, bishop vs pawns, pawn promotion, chess tips, chess facts",
+  "ig": "Three pawns against a bishop. White to move. Who wins? Did you guess right?\n\n#chess #chessendgame #chesstips #chessfacts #chessforbeginners",
+  "slot_dubai": "2026-12-06 02:45"
+ },
+ "SACS": {
+  "title": "A queen against two rooks and a bishop. Black to move. Who wins? #shorts",
+  "desc": "White threatens Rxh7#, and the black king has no squares. 1...Qg1+ 2.Kxg1 (the only legal move), and Black has no legal move left: stalemate, a draw.\n\nDid you see the draw?\n\n#chess #stalemate #chesstricks",
+  "tags": "chess, chess shorts, stalemate, chess tricks, queen sacrifice, chess endgame, chess facts",
+  "ig": "A queen against two rooks and a bishop. Black to move. Who wins? Did you see the draw?\n\n#chess #stalemate #chesstricks #chessfacts #chessendgame",
+  "slot_dubai": "2026-12-06 08:45"
+ },
+ "ENPM": {
+  "title": "Black pushes this pawn two squares. White to move. Mate in one? #shorts",
+  "desc": "1...f5 2.gxf6 e.p.#. The pawn takes en passant, the fifth row opens, and the rook on c5 gives mate. En passant can give checkmate.\n\nDid you know this?\n\n#chess #enpassant #chessrules",
+  "tags": "chess, chess shorts, en passant, checkmate, chess rules, chess puzzle, mate in 1",
+  "ig": "Black pushes this pawn two squares. White to move. Mate in one? Did you know this?\n\n#chess #enpassant #chessrules #checkmate #chesspuzzle",
+  "slot_dubai": "2026-12-06 10:45"
+ },
+ "RUBI": {
+  "title": "Black's queen is attacked. Black to move. Who wins? #shorts",
+  "desc": "Rotlewi - Rubinstein, Lodz 1907. 22...Rxc3! 23.gxh4 Rd2!! 24.Qxd2 Bxe4+ 25.Qg2 Rh3, and Rxh2# can't be stopped. White resigned.\n\nWould you have left the queen?\n\n#chess #chesshistory #queensacrifice",
+  "tags": "chess, chess shorts, akiba rubinstein, chess history, queen sacrifice, chess tactics, checkmate",
+  "ig": "Black's queen is attacked. Black to move. Who wins? Would you have left the queen?\n\n#chess #chesshistory #queensacrifice #chesstactics #checkmate",
+  "slot_dubai": "2026-12-06 12:45"
+ },
+ "PQMT": {
+  "title": "Queen against queen. White to move. Who wins? #shorts",
+  "desc": "1.dxe8=Q#. The pawn takes the queen and becomes a new queen, protected by the queen on c6, and the black king has no square left.\n\nDid you see it?\n\n#chess #checkmate #promotion",
+  "tags": "chess, chess shorts, pawn promotion, checkmate, chess tactics, chess puzzle, chess tips",
+  "ig": "Queen against queen. White to move. Who wins? Did you see it?\n\n#chess #checkmate #promotion #chesstactics #chesspuzzle",
+  "slot_dubai": "2026-12-06 14:45"
+ },
+ "M2QT": {
+  "title": "White to move and mate in two. Every check fails. #shorts",
+  "desc": "1.Kb6!, with no check. Black has only 1...Kc8 or 1...g4, and 2.Qe8# follows either way. None of the first-move checks (Qd8+, Qe8+, Qf8+, Na6+) mates in two.\n\nDid you find the king move?\n\n#chess #chesspuzzle #mateintwo",
+  "tags": "chess, chess shorts, chess puzzle, mate in 2, quiet move, chess tactics, checkmate",
+  "ig": "White to move and mate in two. Every check fails. Did you find the king move?\n\n#chess #chesspuzzle #mateintwo #checkmate #chesstactics",
+  "slot_dubai": "2026-12-06 16:45"
+ },
+ "CSTM": {
+  "title": "White to move and mate in one. The queen has no mate here. #shorts",
+  "desc": "1.O-O-O#. The rook lands on d1 with check, the queen covers the second row, and the black king has no square. Castling can give checkmate.\n\nDid you find it?\n\n#chess #castling #chesspuzzle",
+  "tags": "chess, chess shorts, castling, checkmate, chess rules, chess puzzle, mate in 1",
+  "ig": "White to move and mate in one. The queen has no mate here. Did you find it?\n\n#chess #castling #chesspuzzle #mateinone #chessrules",
+  "slot_dubai": "2026-12-06 18:45"
+ },
+ "KRKR": {
+  "title": "Rook against rook. White to move. Who wins? #shorts",
+  "desc": "1.Rb1+ is a skewer: the king has to step off the b-file (1...Kc4), and 2.Rxb6 leaves a rook against a bare king.\n\nDid you see the skewer?\n\n#chess #chesstactics #skewer",
+  "tags": "chess, chess shorts, skewer, rook endgame, chess tactics, chess tips, chess endgame",
+  "ig": "Rook against rook. White to move. Who wins? Did you see the skewer?\n\n#chess #chesstactics #skewer #chessendgame #chesstips",
+  "slot_dubai": "2026-12-06 20:45"
+ },
+ "ZUGZ": {
+  "title": "White to move. Every single move here loses. #shorts",
+  "desc": "Saemisch - Nimzowitsch, Copenhagen 1923, the Immortal Zugzwang Game. After 25...h6 every White move loses: 26.g4 R5f3 wins the queen, 26.Bc1 Bxb1 wins a piece, and the few pawn moves only delay it. White resigned.\n\nHave you ever been in zugzwang?\n\n#chess #zugzwang #chesshistory",
+  "tags": "chess, chess shorts, zugzwang, nimzowitsch, chess history, chess strategy, chess facts",
+  "ig": "White to move. Every single move here loses. Have you ever been in zugzwang?\n\n#chess #zugzwang #chesshistory #chessstrategy #chessfacts",
+  "slot_dubai": "2026-12-06 22:45"
+ },
+ "PHL2": {
+  "title": "A rook and a pawn against a rook. White to move. Who wins? #shorts",
+  "desc": "The Philidor position. 1.e6 Rb1 2.Kd6 Rd1+ 3.Ke5 Re1+: once the pawn steps to the sixth row, the black rook drops to the first row and checks from behind, and the white king has nowhere to hide. A draw.\n\nDid you know this draw?\n\n#chess #rookendgame #chessendgame",
+  "tags": "chess, chess shorts, philidor position, rook endgame, chess endgame, draw, chess tips",
+  "ig": "A rook and a pawn against a rook. White to move. Who wins? Did you know this draw?\n\n#chess #rookendgame #chessendgame #chesstips #chessforbeginners",
+  "slot_dubai": "2026-12-07 00:45"
+ }
+}
