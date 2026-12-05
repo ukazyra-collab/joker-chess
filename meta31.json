@@ -1,0 +1,51 @@
+{
+ "SX16": {
+  "title": "Black has all sixteen pieces. White has three. White to move. Who wins? #shorts",
+  "desc": "1.Rd8#. The bishop on g5 guards d8 through e7, Black's own bishop on f8 and pawn on f7 box the king in, and none of the other fifteen black pieces can take the rook.\n\nDid you see it?\n\n#chess #checkmate #chesspuzzle",
+  "tags": "chess, chess shorts, checkmate, chess puzzle, chess tactics, opera mate, chess tricks",
+  "ig": "Black has all sixteen pieces. White has three. White to move. Who wins? Did you see it?\n\n#chess #checkmate #chesspuzzle #chesstactics #chesstricks",
+  "slot_dubai": "2026-12-07 20:45"
+ },
+ "NBIP": {
+  "title": "A knight and a pawn against a bishop. White to move. Who wins? #shorts",
+  "desc": "1.Nd7! cuts the bishop's diagonal to e8. 1...Bxd7 2.Kxd7, and the pawn becomes a queen. Tablebase: 1.Nd7 is the only winning move; promoting at once only draws.\n\nDid you find it?\n\n#chess #chessendgame #chesstactics",
+  "tags": "chess, chess shorts, chess endgame, knight vs bishop, interference, chess tactics, chess tips",
+  "ig": "A knight and a pawn against a bishop. White to move. Who wins? Did you find it?\n\n#chess #chessendgame #chesstactics #chesstips #chessfacts",
+  "slot_dubai": "2026-12-07 22:45"
+ },
+ "P4DR": {
+  "title": "Four pawns up. Who wins? #shorts",
+  "desc": "All four pawns are on the a-file, and the black king holds the corner: 1.a7+ Ka8 2.Kb6 is stalemate. The tablebase calls it a draw whatever White plays.\n\nDid you guess right?\n\n#chess #stalemate #chessendgame",
+  "tags": "chess, chess shorts, stalemate, chess endgame, rook pawn, chess tips, chess facts",
+  "ig": "Four pawns up. Who wins? Did you guess right?\n\n#chess #stalemate #chessendgame #chesstips #chessfacts",
+  "slot_dubai": "2026-12-08 00:45"
+ },
+ "PGM1": {
+  "title": "A queen and two rooks against a bishop. Black to move. Who wins? #shorts",
+  "desc": "1...g2#. The bishop on c5 covers g1, the black king on f3 guards the pawn, and the white king is stuck behind his own pawn on h2.\n\nDid you see it?\n\n#chess #checkmate #chesspuzzle",
+  "tags": "chess, chess shorts, checkmate, chess puzzle, pawn mate, chess tactics, chess tricks",
+  "ig": "A queen and two rooks against a bishop. Black to move. Who wins? Did you see it?\n\n#chess #checkmate #chesspuzzle #chesstactics #chesstricks",
+  "slot_dubai": "2026-12-08 02:45"
+ },
+ "FPRM": {
+  "title": "The fastest a pawn can become a queen is move five. #shorts",
+  "desc": "A pawn has six squares to go: two on its first move, then one per move, so five moves is the minimum. 1.e4 d5 2.exd5 c6 3.dxc6 Nf6 4.cxb7 Nbd7 5.bxa8=Q.\n\nDid you know this?\n\n#chess #chessfacts #promotion",
+  "tags": "chess, chess shorts, chess facts, promotion, chess records, chess openings, chess tips",
+  "ig": "The fastest a pawn can become a queen is move five. Did you know this?\n\n#chess #chessfacts #promotion #chessrecords #chesstips",
+  "slot_dubai": "2026-12-08 08:45"
+ },
+ "MRPH": {
+  "title": "Black has three queens. White has a rook and a bishop. White to move. Who wins? #shorts",
+  "desc": "Morphy's mate: 1.Bf6# checks along the long diagonal, the rook on g1 covers g7 and g8, and Black's own pawn takes h7. Three queens can't stop it.\n\nDid you see it?\n\n#chess #checkmate #chesspuzzle",
+  "tags": "chess, chess shorts, morphy's mate, checkmate, chess puzzle, chess tactics, chess patterns",
+  "ig": "Black has three queens. White has a rook and a bishop. White to move. Who wins? Did you see it?\n\n#chess #checkmate #chesspuzzle #chesstactics #chesspatterns",
+  "slot_dubai": "2026-12-08 10:45"
+ },
+ "M218": {
+  "title": "White to move has two hundred and eighteen legal moves here. That is the record. #shorts",
+  "desc": "Nenad Petrović's composition from 1964: White to move has 218 legal moves. A computer search later proved that no position reachable in a real game has more. In a normal position you have about 35.\n\nCould you count them?\n\n#chess #chessfacts #chessrecords",
+  "tags": "chess, chess shorts, chess facts, chess records, chess problems, chess composition, chess trivia",
+  "ig": "White to move has two hundred and eighteen legal moves here. That is the record. Could you count them?\n\n#chess #chessfacts #chessrecords #chesstrivia #chessproblems",
+  "slot_dubai": "2026-12-08 12:45"
+ }
+}
