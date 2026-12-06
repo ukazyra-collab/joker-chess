@@ -1,0 +1,82 @@
+{
+ "P3NN": {
+  "title": "Three pawns against two knights. Who wins? #shorts",
+  "desc": "Pushing a pawn only draws. 1.Kf7! hits the knight on g8: 1...Ne7 2.g6 Nf6 3.Kxe7, and the pawns walk in. Tablebase: 1.Kf7 is the only winning move.\n\nDid you know this one?\n\n#chess #chessendgame #chesspuzzle",
+  "tags": "chess, chess shorts, chess endgame, pawns vs knights, king activity, chess puzzle, chess tips",
+  "ig": "Three pawns against two knights. Who wins? Did you know this one?\n\n#chess #chessendgame #chesspuzzle #chesstactics #chesstips",
+  "slot_dubai": "2026-12-09 02:45",
+  "youtube": false
+ },
+ "SKBQ": {
+  "title": "A bishop against a queen. Who wins? #shorts",
+  "desc": "1.d8=Q only draws (1...Qa5+ 2.Kd7 Qxd8+). 1.Bd1+! is a skewer: 1...Kc3 2.Bxa4 Kd4 3.d8=Q+, and White wins. Tablebase: 1.Bd1+ is the only winning move.\n\nSend this to someone who would make a queen.\n\n#chess #chessendgame #chesspuzzle",
+  "tags": "chess, chess shorts, chess endgame, skewer, bishop vs queen, chess tactics, chess tips",
+  "ig": "A bishop against a queen. Who wins? Send this to someone who would make a queen.\n\n#chess #chessendgame #chesspuzzle #chesstactics #chesstips",
+  "slot_dubai": "2026-12-09 08:45",
+  "youtube": false
+ },
+ "UPNK": {
+  "title": "Don't Make a QUEEN Here, Make a KNIGHT 😳 #shorts",
+  "desc": "1.b8=Q? Qh3+ 2.Kg1 Qxe3+ and Black's queen holds the draw. 1.b8=N+! forks the king and the queen: 1...Kb6 2.Nxd7+, and a knight and a pawn beat a lone king. Tablebase: 1.b8=N+ is the only winning move.\n\nDid you know this one?\n\n#chess #chessendgame #chesspuzzle",
+  "tags": "chess, chess shorts, underpromotion, knight fork, chess endgame, chess tactics, chess tips",
+  "ig": "Don't make a queen here. Make a knight. Did you know this one?\n\n#chess #chessendgame #chesspuzzle #chesstactics #chesstips",
+  "slot_dubai": "2026-12-09 10:45",
+  "youtube": true
+ },
+ "UPRK": {
+  "title": "Make a queen here, and it's a draw. Make a rook, and White wins. #shorts",
+  "desc": "1.f8=Q? is stalemate: the queen takes g7, g8 and h8, the white king takes g6 and h6. 1.f8=R! leaves g7 free: 1...Kg7 2.Kg5 Kh7 3.Rf7+ Kg8 4.Kg6 Kh8 5.Rf8#.\n\nSend this to someone who always makes a queen.\n\n#chess #stalemate #chessendgame",
+  "tags": "chess, chess shorts, underpromotion, stalemate, chess endgame, chess tricks, chess tips",
+  "ig": "Make a queen here, and it's a draw. Make a rook, and White wins. Send this to someone who always makes a queen.\n\n#chess #stalemate #chessendgame #chesstricks #chessfacts",
+  "slot_dubai": "2026-12-09 12:45",
+  "youtube": true
+ },
+ "THQS": {
+  "title": "THREE Queens vs One: Who Wins? 🤯 #shorts",
+  "desc": "The black king has no square and the e4 queen pins g6. 1...Qb1+! Block it (2.Qf1 Qxf1# or 2.Qe1 Qxe1+ 3.Qf1 Qxf1#) and White is mated; take it (2.Qxb1) and Black has no move: stalemate. Three queens up, and it's a draw.\n\nDid you know this one?\n\n#chess #stalemate #chessendgame",
+  "tags": "chess, chess shorts, stalemate, chess tricks, queen sacrifice, chess endgame, chess facts",
+  "ig": "Three queens against one. Black to move. Who wins? Did you know this one?\n\n#chess #stalemate #chessendgame #chesstricks #chessfacts",
+  "slot_dubai": "2026-12-09 14:45",
+  "youtube": true
+ },
+ "R3UP": {
+  "title": "Three whole rooks up. Black to move. Who wins? #shorts",
+  "desc": "The black king can't move and the rook on e7 pins g7. 1...Qh3+! 2.Kg1 Qh1+ 3.Kxh1 is stalemate, and so are 2.Kxh3 and 2.gxh3. Every other Black move gets mated.\n\nSend this to someone who never resigns.\n\n#chess #stalemate #chessendgame",
+  "tags": "chess, chess shorts, stalemate, desperado, chess endgame, chess tricks, chess facts",
+  "ig": "Three whole rooks up. Black to move. Who wins? Send this to someone who never resigns.\n\n#chess #stalemate #chessendgame #chesstricks #chessfacts",
+  "slot_dubai": "2026-12-09 16:45",
+  "youtube": true
+ },
+ "PRSK": {
+  "title": "Both pawns run. White moves first. Who wins? #shorts",
+  "desc": "1.a7? h2 2.a8=Q h1=Q+ is a skewer on the long diagonal: the new queen falls. Only 1.Kf3! wins: 1...h2 2.Kg2 h1=Q+ 3.Kxh1, and the a-pawn walks in. Tablebase: every other White move loses.\n\nDid you know this one?\n\n#chess #chessendgame #chesspuzzle",
+  "tags": "chess, chess shorts, pawn race, skewer, chess endgame, chess puzzle, chess tips",
+  "ig": "Both pawns run. White moves first. Who wins? Did you know this one?\n\n#chess #chessendgame #chesspuzzle #chesstactics #chesstips",
+  "slot_dubai": "2026-12-09 18:45",
+  "youtube": false
+ },
+ "QQRP": {
+  "title": "A queen and a rook up. Black to move. Who wins? #shorts",
+  "desc": "White threatens mate, so Black checks: 1...Qe1+ 2.Kh2 Qh4+ 3.Kg1 Qe1+. Nothing can block, and every other Black move gets mated. A draw by repetition.\n\nSend this to someone who thinks a queen up always wins.\n\n#chess #perpetualcheck #chessendgame",
+  "tags": "chess, chess shorts, perpetual check, chess endgame, chess tricks, draw, chess tips",
+  "ig": "A queen and a rook up. Black to move. Who wins? Send this to someone who thinks a queen up always wins.\n\n#chess #perpetualcheck #chessendgame #chesstricks #chesstips",
+  "slot_dubai": "2026-12-09 20:45",
+  "youtube": false
+ },
+ "QVRN": {
+  "title": "A queen against a rook and a knight. Who wins? #shorts",
+  "desc": "Only one move wins, and it isn't a check: 1.Qe4! pins the rook on c2 to the king on b1. 1...Nf2 2.Qxc2+ Ka1 3.Qc1#. Tablebase: 1.Qe4 is the only winning move.\n\nDid you know this one?\n\n#chess #chessendgame #chesspuzzle",
+  "tags": "chess, chess shorts, chess endgame, pin, queen vs rook, chess tactics, chess puzzle",
+  "ig": "A queen against a rook and a knight. Who wins? Did you know this one?\n\n#chess #chessendgame #chesspuzzle #chesstactics #chesstips",
+  "slot_dubai": "2026-12-09 22:45",
+  "youtube": false
+ },
+ "THQP": {
+  "title": "Three queens up, and Black still draws. #shorts",
+  "desc": "1...Qe2+ 2.Kg1 Qe1+ 3.Kg2 Qe2+: the checks never end, nothing can block, and 2.Kh3 or 2.Kh1 get mated. A draw by repetition against three queens.\n\nSend this to someone who would resign as Black.\n\n#chess #perpetualcheck #chessendgame",
+  "tags": "chess, chess shorts, perpetual check, chess endgame, chess tricks, draw, chess facts",
+  "ig": "Three queens up, and Black still draws. Send this to someone who would resign as Black.\n\n#chess #perpetualcheck #chessendgame #chesstricks #chessfacts",
+  "slot_dubai": "2026-12-10 00:45",
+  "youtube": false
+ }
+}
