@@ -1,0 +1,82 @@
+{
+ "R5V5": {
+  "title": "Five ROOKS Each, White Moves First: Who Wins? 🤯 #shorts",
+  "desc": "The armies are mirrored, so whoever moves first decides it. 1.Ra3+ checks along the open a-file, Black's only answer is 1...Ra6, and 2.Rxa6# (the rook on b1 covers b7). With Black to move, 1...Ra6+ 2.Ra3 Rxa3# mates White the same way. Stockfish: 1.Ra3+ is the only mate.\n\nDid you know this one?\n\n#chess #checkmate #chessendgame",
+  "tags": "chess, chess shorts, chess puzzle, checkmate, rooks, first move, chess tactics",
+  "ig": "Five rooks each. White moves first. Who wins? Did you know this one?\n\n#chess #checkmate #chessendgame #chesstricks #chesstips",
+  "slot_dubai": "2026-12-10 02:45",
+  "youtube": true
+ },
+ "K12D": {
+  "title": "How many knights cover the whole board? #shorts",
+  "desc": "Twelve. A knight attacks at most eight squares, and eleven knights always leave a square uncovered. With twelve (b6 c2 c3 c5 c6 d3 e6 f3 f4 f6 f7 g3) every square is taken or attacked, and twelve is the minimum.\n\nSend this to someone who loves knights.\n\n#chess #chesspuzzle #chessfacts",
+  "tags": "chess, chess shorts, chess puzzle, knights, chess math, chess facts, chess tips",
+  "ig": "How many knights cover the whole board? Send this to someone who loves knights.\n\n#chess #chesspuzzle #chessfacts #chessmath #chesstips",
+  "slot_dubai": "2026-12-10 08:45",
+  "youtube": true
+ },
+ "P3BB": {
+  "title": "Three pawns against two bishops. Who wins? #shorts",
+  "desc": "1.e8=Q? Bxe8 only draws. 1.f6! first: 1...Bd1 2.g6 Bc2 3.f7 Bb1 4.e8=Q, and two bishops can't stop three pawns. Tablebase: 1.f6 is the only winning move, and every promotion draws.\n\nDid you know this one?\n\n#chess #chessendgame #chesspuzzle",
+  "tags": "chess, chess shorts, chess endgame, pawns vs bishops, quiet move, chess puzzle, chess tips",
+  "ig": "Three pawns against two bishops. Who wins? Did you know this one?\n\n#chess #chessendgame #chesspuzzle #chesstactics #chesstips",
+  "slot_dubai": "2026-12-10 10:45",
+  "youtube": true
+ },
+ "UPB2": {
+  "title": "A queen draws here. A bishop wins. #shorts",
+  "desc": "1.f8=Q? and 1.f8=R? are stalemate: the knight on g8 is pinned on the eighth row, and the white king covers g7 and h7. 1.f8=B! leaves the knight free: 1...Nf6 2.Kxf6 Kg8 3.Ke7 Kh7 4.Kf7 Kh8 5.Bg7+ Kh7 6.Bg6#. Tablebase: f8=B wins fastest (f8=N wins too, much slower).\n\nSend this to someone who always makes a queen.\n\n#chess #checkmate #chessendgame",
+  "tags": "chess, chess shorts, underpromotion, stalemate, chess endgame, two bishops, chess tips",
+  "ig": "A queen draws here. A bishop wins. Send this to someone who always makes a queen.\n\n#chess #checkmate #chessendgame #chesstricks #chesstips",
+  "slot_dubai": "2026-12-10 12:45",
+  "youtube": false
+ },
+ "QQMT": {
+  "title": "Both Sides Make a QUEEN: Who Wins? 😳 #shorts",
+  "desc": "1.e8=Q a1=Q 2.Qh5#: the white king covers g2, g3 and g4, and the queen checks down the h-file. Tablebase: 1.e8=Q is the only winning move (1...Kh2 or 1...Kh4 are mated a move later); three king moves draw, everything else loses.\n\nDid you know this one?\n\n#chess #checkmate #chessendgame",
+  "tags": "chess, chess shorts, pawn race, promotion, checkmate, chess endgame, chess tips",
+  "ig": "Both sides make a queen. Who wins? Did you know this one?\n\n#chess #checkmate #chessendgame #chesstricks #chesstips",
+  "slot_dubai": "2026-12-10 14:45",
+  "youtube": true
+ },
+ "KBPM": {
+  "title": "A bishop can never mate a lone king. #shorts",
+  "desc": "A king and a bishop alone only draw. Here Black's own pawn blocks h7: 1.Be5# (the white king covers g7 and g8). Without the pawn, 1.Be5+ Kh7 and the king walks out.\n\nSend this to someone who thinks a bishop can't mate.\n\n#chess #checkmate #chessendgame",
+  "tags": "chess, chess shorts, checkmate, bishop, chess rules, chess endgame, chess tips",
+  "ig": "A bishop can never mate a lone king. Send this to someone who thinks a bishop can't mate.\n\n#chess #checkmate #chessendgame #chesstricks #chesstips",
+  "slot_dubai": "2026-12-10 16:45",
+  "youtube": true
+ },
+ "P5Q": {
+  "title": "Five pawns against a queen. Who wins? #shorts",
+  "desc": "1.e6? Qe7+ only draws. 1.g7! wins: 1...Qd2+ 2.Kg6 Qxd5 3.Kh7 Qd7 4.Kh8, the king hides in the corner, 4...Qxf5 5.g8=Q+. Stockfish: 1.g7 is the only winning move.\n\nDid you know this one?\n\n#chess #chessendgame #chesspuzzle",
+  "tags": "chess, chess shorts, chess endgame, pawns vs queen, chess puzzle, chess tactics, chess tips",
+  "ig": "Five pawns against a queen. Who wins? Did you know this one?\n\n#chess #chessendgame #chesspuzzle #chesstactics #chesstips",
+  "slot_dubai": "2026-12-10 18:45",
+  "youtube": false
+ },
+ "B2SD": {
+  "title": "Two whole bishops up, and it's a draw. #shorts",
+  "desc": "Both white bishops stand on light squares, so they can never check a king on a dark square, and no series of legal moves can end in checkmate: a dead position, drawn at once (FIDE Laws 5.2.2). With one bishop on each colour, White wins.\n\nSend this to someone who thinks two bishops always win.\n\n#chess #chessrules #chessfacts",
+  "tags": "chess, chess shorts, chess rules, dead position, bishops, draw, chess facts",
+  "ig": "Two whole bishops up, and it's a draw. Send this to someone who thinks two bishops always win.\n\n#chess #chessrules #chessfacts #chessendgame #chesstips",
+  "slot_dubai": "2026-12-10 20:45",
+  "youtube": false
+ },
+ "BPSK": {
+  "title": "One step from a queen. Who wins? #shorts",
+  "desc": "1.g8=Q a1=Q 2.Qg1+ Kd2 (2...Ke2 is the same) 3.Qxa1: the check on the first row is a skewer. Tablebase: 1.g8=Q is the only winning move; the king moves draw.\n\nDid you know this one?\n\n#chess #chessendgame #chesspuzzle",
+  "tags": "chess, chess shorts, pawn race, skewer, promotion, chess endgame, chess tips",
+  "ig": "One step from a queen. Who wins? Did you know this one?\n\n#chess #chessendgame #chesspuzzle #chesstactics #chesstips",
+  "slot_dubai": "2026-12-10 22:45",
+  "youtube": false
+ },
+ "P3RN": {
+  "title": "Three pawns or a rook and a knight? #shorts",
+  "desc": "1.a7? only draws. 1.c7! wins: 1...Ra2+ 2.Kb6 Nc6 3.bxc6 Rb2+ 4.Ka7 Rb1 5.c8=Q. Tablebase: 1.c7 is the only winning move.\n\nSend this to someone who trusts the rook.\n\n#chess #chessendgame #chesspuzzle",
+  "tags": "chess, chess shorts, chess endgame, pawns vs pieces, chess puzzle, chess tactics, chess tips",
+  "ig": "Three pawns or a rook and a knight? Send this to someone who trusts the rook.\n\n#chess #chessendgame #chesspuzzle #chesstactics #chesstips",
+  "slot_dubai": "2026-12-11 00:45",
+  "youtube": false
+ }
+}
