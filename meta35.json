@@ -1,0 +1,82 @@
+{
+ "S204": {
+  "title": "How many squares are on a chessboard? #shorts",
+  "desc": "204. The 64 small ones are only the start: 49 squares of two by two, 36 of three by three, then 25, 16, 9, 4 and the whole board. 64 + 49 + 36 + 25 + 16 + 9 + 4 + 1 = 204.\n\nDid you know this one?\n\n#chess #chesspuzzle #chessfacts",
+  "tags": "chess, chess shorts, chess puzzle, chess math, chessboard, squares, chess facts",
+  "ig": "How many squares are on a chessboard? Did you know this one?\n\n#chess #chesspuzzle #chessfacts #chessmath #chesstips",
+  "slot_dubai": "2026-12-11 02:45",
+  "youtube": true
+ },
+ "K16F": {
+  "title": "How many kings fit without attacking each other? #shorts",
+  "desc": "Sixteen. A king guards every square around it. Split the board into sixteen boxes of two by two: two kings in one box always touch, so each box holds one king at most. Kings on a1, a3, a5, a7, c1 ... g7 fill all sixteen.\n\nSend this to someone who loves chess puzzles.\n\n#chess #chesspuzzle #chessfacts",
+  "tags": "chess, chess shorts, chess puzzle, chess math, kings, chess facts, chess tips",
+  "ig": "How many kings fit without attacking each other? Send this to someone who loves chess puzzles.\n\n#chess #chesspuzzle #chessfacts #chessmath #chesstips",
+  "slot_dubai": "2026-12-11 08:45",
+  "youtube": true
+ },
+ "PSKQ": {
+  "title": "A Pawn vs a Whole QUEEN: Who Wins? 😳 #shorts",
+  "desc": "1.a8=Q+ checks along the long diagonal, and the black queen on h1 stands right behind the king: 1...Kd6 2.Qxh1, the skewer. Tablebase: 1.a8=Q+ is the only winning move.\n\nDid you know this one?\n\n#chess #chessendgame #chesspuzzle",
+  "tags": "chess, chess shorts, skewer, promotion, pawn vs queen, chess endgame, chess tips",
+  "ig": "A pawn against a whole queen. Who wins? Did you know this one?\n\n#chess #chessendgame #chesspuzzle #chesstactics #chesstips",
+  "slot_dubai": "2026-12-11 10:45",
+  "youtube": true
+ },
+ "B3DR": {
+  "title": "A bishop and three pawns up. Who wins? #shorts",
+  "desc": "A draw. The bishop walks on light squares and the corner h8 is dark, so the king can never be driven out. 1.h7 Kxh7, and 1.Bf5 is stalemate. Tablebase: all twelve white moves draw.\n\nSend this to someone who trusts the extra pieces.\n\n#chess #chessendgame #chesspuzzle",
+  "tags": "chess, chess shorts, wrong bishop, stalemate, chess endgame, draw, chess tips",
+  "ig": "A bishop and three pawns up. Who wins? Send this to someone who trusts the extra pieces.\n\n#chess #chessendgame #chesspuzzle #chesstactics #chesstips",
+  "slot_dubai": "2026-12-11 12:45",
+  "youtube": true
+ },
+ "P4RB": {
+  "title": "Four pawns against a rook and a bishop. Who wins? #shorts",
+  "desc": "1.g6? Bxg6 only draws. 1.f7! wins: the light bishop can never cover f8. 1...Kb2 2.f8=Q Rb7 3.Qxf5. Stockfish: 1.f7 is the only winning move.\n\nDid you know this one?\n\n#chess #chessendgame #chesspuzzle",
+  "tags": "chess, chess shorts, chess endgame, pawns vs pieces, chess puzzle, chess tactics, chess tips",
+  "ig": "Four pawns against a rook and a bishop. Who wins? Did you know this one?\n\n#chess #chessendgame #chesspuzzle #chesstactics #chesstips",
+  "slot_dubai": "2026-12-11 14:45",
+  "youtube": false
+ },
+ "QV2P": {
+  "title": "A QUEEN vs Two Pawns: Who Wins? 🤯 #shorts",
+  "desc": "A draw. Any quiet move loses: 1.Qg4? b1=Q+. So the queen has to keep checking: 1.Qc5+ Kb3 2.Qd5+ Ka3 3.Qc5+, and the checks never end. Tablebase: a draw, and only the checks hold it.\n\nSend this to someone who thinks a queen always wins.\n\n#chess #chessendgame #chesspuzzle",
+  "tags": "chess, chess shorts, perpetual check, queen vs pawns, chess endgame, draw, chess tips",
+  "ig": "A whole queen against two pawns. Who wins? Send this to someone who thinks a queen always wins.\n\n#chess #chessendgame #chesspuzzle #chesstactics #chesstips",
+  "slot_dubai": "2026-12-11 16:45",
+  "youtube": true
+ },
+ "BRQ4": {
+  "title": "Four queens up. Black to move. Who wins? #shorts",
+  "desc": "Black. 1...Re1# at once: White's own pawns on f2, g2 and h2 box the king in, and none of the four queens can get back to the first row. Every other black move loses.\n\nDid you know this one?\n\n#chess #checkmate #chessendgame",
+  "tags": "chess, chess shorts, checkmate, back rank, four queens, chess tactics, chess tips",
+  "ig": "Four queens up. Black to move. Who wins? Did you know this one?\n\n#chess #checkmate #chessendgame #chesstricks #chesstips",
+  "slot_dubai": "2026-12-11 18:45",
+  "youtube": false
+ },
+ "RVQR": {
+  "title": "This rook beats a whole queen. #shorts",
+  "desc": "Black to move. 1...Ra4+ checks along the fourth row, the king has to step off it, and 2...Rxh4 takes the queen. Tablebase: 1...Ra4+ is the only winning move; the other twenty lose.\n\nSend this to someone who thinks a queen always wins.\n\n#chess #chessendgame #chesspuzzle",
+  "tags": "chess, chess shorts, skewer, rook vs queen, chess endgame, chess tactics, chess tips",
+  "ig": "This rook beats a whole queen. Send this to someone who thinks a queen always wins.\n\n#chess #chessendgame #chesspuzzle #chesstactics #chesstips",
+  "slot_dubai": "2026-12-11 20:45",
+  "youtube": false
+ },
+ "RKBX": {
+  "title": "King and rook mate any lone king. #shorts",
+  "desc": "1.Kf5 Kh7 2.Kf6 Kh8 3.Rh6+ Kg8 4.Rh3 Kf8 5.Rh8#. The white king walks up, the black king is stuck on the edge, and the rook mates on the back row. Mate in five.\n\nDid you know this one?\n\n#chess #checkmate #chessendgame",
+  "tags": "chess, chess shorts, checkmate, rook mate, chess endgame, chess basics, chess tips",
+  "ig": "King and rook mate any lone king. Did you know this one?\n\n#chess #checkmate #chessendgame #chesstricks #chesstips",
+  "slot_dubai": "2026-12-11 22:45",
+  "youtube": false
+ },
+ "P4RN": {
+  "title": "Four pawns against a rook and a knight. Who wins? #shorts",
+  "desc": "1.b7? Rc2 2.b8=Q+ Nxb8 3.Kxb8 only draws. 1.c6! kicks the knight away: 1...Nf8 2.b7 Ra2 3.a6 Rc2 4.c7, and the rook can't stop them all. Stockfish: 1.c6 is the only winning move.\n\nSend this to someone who trusts the rook.\n\n#chess #chessendgame #chesspuzzle",
+  "tags": "chess, chess shorts, chess endgame, pawns vs pieces, chess puzzle, chess tactics, chess tips",
+  "ig": "Four pawns against a rook and a knight. Who wins? Send this to someone who trusts the rook.\n\n#chess #chessendgame #chesspuzzle #chesstactics #chesstips",
+  "slot_dubai": "2026-12-12 00:45",
+  "youtube": false
+ }
+}
