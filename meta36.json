@@ -1,0 +1,91 @@
+{
+ "B8DM": {
+  "title": "How many bishops guard every square? #shorts",
+  "desc": "Eight. A bishop only sees its own diagonals, and eight bishops on one middle file (d1 to d8) hit or hold every square. With seven (d1 to d7), d8 and h4 stay free, and no seven bishops can ever cover the whole board.\n\nDid you know this one?\n\n#chess #chesspuzzle #chessfacts",
+  "tags": "chess, chess shorts, chess puzzle, chess math, bishops, chess facts, chess tips",
+  "ig": "How many bishops guard every square? Did you know this one?\n\n#chess #chesspuzzle #chessfacts #chessmath #chesstips",
+  "slot_dubai": "2026-12-12 02:45",
+  "youtube": false
+ },
+ "CSE4": {
+  "title": "The earliest you can castle is move four. #shorts",
+  "desc": "Castling needs the squares between the king and the rook empty: a pawn move frees the bishop, then the knight and the bishop leave. 1.e4 e5 2.Nf3 Nf6 3.Bc4 Bc5 4.O-O O-O. Castling queenside takes one move more.\n\nSend this to someone who castles late.\n\n#chess #chessfacts #chessrules",
+  "tags": "chess, chess shorts, castling, chess facts, chess rules, chess openings, chess tips",
+  "ig": "The earliest you can castle is move four. Send this to someone who castles late.\n\n#chess #chessfacts #chessrules #chessrecords #chesstips",
+  "slot_dubai": "2026-12-12 08:45",
+  "youtube": true
+ },
+ "K9DM": {
+  "title": "How many kings guard every square? #shorts",
+  "desc": "Nine. A king guards only the squares around it, and a1, d1, g1, a4, d4, g4, a7, d7 and g7 are too far apart for one king to guard two of them. Kings on b2, e2, h2, b5, e5, h5, b8, e8 and h8 guard all 64.\n\nDid you know this one?\n\n#chess #chesspuzzle #chessfacts",
+  "tags": "chess, chess shorts, chess puzzle, chess math, kings, chess facts, chess tips",
+  "ig": "How many kings guard every square? Did you know this one?\n\n#chess #chesspuzzle #chessfacts #chessmath #chesstips",
+  "slot_dubai": "2026-12-12 10:45",
+  "youtube": true
+ },
+ "P2RB": {
+  "title": "Two pawns against a rook and a bishop. Who wins? #shorts",
+  "desc": "1.g8=Q? Rxg8 2.Kxg8 Bxf6 is only a draw. 1.f7! first: it hits the rook, 1...Bh4 2.fxe8=Q, and g8 is next. Tablebase: 1.f7 is the only winning move.\n\nSend this to someone who would promote right away.\n\n#chess #chessendgame #chesspuzzle",
+  "tags": "chess, chess shorts, chess endgame, pawns vs pieces, chess puzzle, chess tactics, chess tips",
+  "ig": "Two pawns against a rook and a bishop. Who wins? Send this to someone who would promote right away.\n\n#chess #chessendgame #chesspuzzle #chesstactics #chesstips",
+  "slot_dubai": "2026-12-12 12:45",
+  "youtube": false
+ },
+ "SWDY": {
+  "title": "This rook can never be taken. #shorts",
+  "desc": "Black's king and pawns can't move, so the rook checks forever: 1...Rg2+ 2.Kf1 Rf2+ 3.Ke1 Re2+ 4.Kd1 Rd2+. Take it, and it's stalemate. A queen against a rook, and it's a draw.\n\nDid you know this one?\n\n#chess #stalemate #chessendgame",
+  "tags": "chess, chess shorts, stalemate, desperado rook, chess endgame, chess tricks, chess facts",
+  "ig": "This rook can never be taken. Did you know this one?\n\n#chess #stalemate #chessendgame #chesstricks #chessfacts",
+  "slot_dubai": "2026-12-12 12:45",
+  "youtube": true,
+  "instagram": false
+ },
+ "RETI": {
+  "title": "The KING Is Too Far From Both Pawns: Who Wins? 🤯 #shorts",
+  "desc": "Richard Reti's study (1921). 1.Kg7! h4 2.Kf6: walking down the diagonal, the king chases both pawns at once. 2...Kb6 3.Ke5 Kxc6 4.Kf4 catches the h-pawn, and 2...h3 3.Ke7 h2 4.c7 makes a queen too. Tablebase: 1.Kg7 is the only move that draws.\n\nDid you know this one?\n\n#chess #chessendgame #chesspuzzle",
+  "tags": "chess, chess shorts, reti study, king and pawn endgame, chess endgame, chess studies, chess tips",
+  "ig": "White's king is far from both pawns. Who wins? Did you know this one?\n\n#chess #chessendgame #chesspuzzle #chesstactics #chesstips",
+  "slot_dubai": "2026-12-12 14:45",
+  "youtube": true
+ },
+ "ARB1": {
+  "title": "A Whole ARMY Up, Black to Move: Who Wins? 😳 #shorts",
+  "desc": "Black: 1...Rh2#. The knight on f3 covers g1 and guards h2, and the rook on h2 covers g2: the Arabian mate. White's whole army never gets a move. Every other Black move loses.\n\nSend this to someone who counts material.\n\n#chess #checkmate #chessendgame",
+  "tags": "chess, chess shorts, checkmate, arabian mate, chess tactics, chess puzzle, chess tips",
+  "ig": "A whole army up. Black to move. Who wins? Send this to someone who counts material.\n\n#chess #checkmate #chessendgame #chesstricks #chesstips",
+  "slot_dubai": "2026-12-12 16:45",
+  "youtube": true
+ },
+ "EPLT": {
+  "title": "His own rooks get this king mated. #shorts",
+  "desc": "1.Qe6#: the queen covers d7, e7 and f7, and the king's own rooks on d8 and f8 take his last squares. It's called the epaulette mate. Stockfish: Qe6 is the only mate.\n\nDid you know this one?\n\n#chess #checkmate #chessendgame",
+  "tags": "chess, chess shorts, checkmate, epaulette mate, chess patterns, chess tactics, chess tips",
+  "ig": "His own rooks get this king mated. Did you know this one?\n\n#chess #checkmate #chessendgame #chesstricks #chesstips",
+  "slot_dubai": "2026-12-12 18:45",
+  "youtube": false
+ },
+ "S16R": {
+  "title": "Sixteen pieces cannot stop this rook. #shorts",
+  "desc": "1.Rd8#. The bishop on g5 guards d8 through e7, Black's own bishop on f8 and pawn on f7 box the king in, and none of the other fifteen black pieces can take the rook.\n\nSend this to someone who trusts numbers.\n\n#chess #checkmate #chessendgame",
+  "tags": "chess, chess shorts, checkmate, chess puzzle, chess tactics, chess tricks, chess tips",
+  "ig": "Sixteen pieces cannot stop this rook. Send this to someone who trusts numbers.\n\n#chess #checkmate #chessendgame #chesstricks #chesstips",
+  "slot_dubai": "2026-12-12 20:45",
+  "youtube": false
+ },
+ "B2MT": {
+  "title": "Two bishops can mate a lone king. #shorts",
+  "desc": "Careful: 1.Kf7?? is stalemate. 1.Kg6 Kg8 2.Bh6 Kh8 3.Bg7+ Kg8 4.Ba2#: the light bishop checks from a2, the dark one and the king take every other square.\n\nDid you know this one?\n\n#chess #checkmate #chessendgame",
+  "tags": "chess, chess shorts, checkmate, two bishops, chess endgame, basic mates, chess tips",
+  "ig": "Two bishops can mate a lone king. Did you know this one?\n\n#chess #checkmate #chessendgame #chesstricks #chesstips",
+  "slot_dubai": "2026-12-12 22:45",
+  "youtube": false
+ },
+ "FPRR": {
+  "title": "A pawn can become a queen on move five. #shorts",
+  "desc": "A pawn has six squares to go: two on its first move, then one per move, so five moves is the minimum. 1.e4 d5 2.exd5 c6 3.dxc6 Nf6 4.cxb7 Nbd7 5.bxa8=Q.\n\nSend this to someone who thinks pawns are slow.\n\n#chess #chessfacts #chessrules",
+  "tags": "chess, chess shorts, chess facts, promotion, chess records, chess openings, chess tips",
+  "ig": "A pawn can become a queen on move five. Send this to someone who thinks pawns are slow.\n\n#chess #chessfacts #chessrules #chessrecords #chesstips",
+  "slot_dubai": "2026-12-13 00:45",
+  "youtube": false
+ }
+}
