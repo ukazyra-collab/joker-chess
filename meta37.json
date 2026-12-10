@@ -1,0 +1,43 @@
+{
+ "KRAB": {
+  "title": "This is castling. Up the board. #shorts",
+  "desc": "1.e8=R Kg2 2.castles up the e-file (king e1 to e3, rook e8 to e2): checkmate. Tim Krabbé's 1972 problem (the idea is called Pam-Krabbé castling) used the old castling rule, which never said the king and the rook must stand on the first row. Today the FIDE Laws say castling is a move along the player's first rank.\n\nDid you know this one?\n\n#chess #chessrules #chessfacts",
+  "tags": "chess, chess shorts, castling, chess rules, chess facts, chess history, chess tips",
+  "ig": "This is castling. Up the board. Did you know this one?\n\n#chess #chessrules #chessfacts #castling #chesstips",
+  "slot_dubai": "2026-12-13 08:45",
+  "youtube": true
+ },
+ "P2BY": {
+  "title": "Two PAWNS vs Two BISHOPS: Who Wins? 🤯 #shorts",
+  "desc": "1.f7! hits the bishop on e8, and f8 is a dark square that the light bishops can't guard. Wherever the bishop goes, a pawn becomes a queen: 1...Bg2 2.fxe8=Q+ Ka7 3.g7 Bf1 4.g8=Q. Tablebase: 1.f7 is the only winning move.\n\nDid you know this one?\n\n#chess #chessendgame #chesspuzzle",
+  "tags": "chess, chess shorts, chess endgame, pawns vs bishops, promotion, chess tactics, chess tips",
+  "ig": "Two pawns against two bishops. Who wins? Did you know this one?\n\n#chess #chessendgame #chesspuzzle #chesstactics #chesstips",
+  "slot_dubai": "2026-12-13 10:45",
+  "youtube": true,
+  "instagram": false
+ },
+ "NTLP": {
+  "title": "Take this pawn, and it's a draw. #shorts",
+  "desc": "1.Qxa2?? is stalemate: the black king on h8 has no square, because the queen and the king on g6 cover g8, g7 and h7. White had four mates in one instead: Qf8#, Qe8#, Qg7# and Qh7#. Tablebase: after Qxa2 it's a draw.\n\nSend this to someone who grabs every pawn.\n\n#chess #stalemate #checkmate",
+  "tags": "chess, chess shorts, stalemate, checkmate, chess endgame, chess tricks, chess tips",
+  "ig": "Take this pawn, and it's a draw. Send this to someone who grabs every pawn.\n\n#chess #stalemate #checkmate #chesstricks #chesstips",
+  "slot_dubai": "2026-12-13 12:45",
+  "youtube": true
+ },
+ "QVBS": {
+  "title": "QUEEN vs BISHOP: Who Wins? 😳 #shorts",
+  "desc": "Black to move: 1...Bb3+! The queen on g8 stands behind her king on the same diagonal: 2.Kd6 Bxg8, and a king and a bishop can't mate. A draw. Tablebase: 1...Bb3+ is the only move that saves Black (even 1...Bf3+ loses).\n\nDid you know this one?\n\n#chess #chessendgame #chesspuzzle",
+  "tags": "chess, chess shorts, chess endgame, skewer, chess tactics, chess puzzle, chess tips",
+  "ig": "A whole queen against a bishop. Black to move. Who wins? Did you know this one?\n\n#chess #chessendgame #chesspuzzle #chesstactics #chesstips",
+  "slot_dubai": "2026-12-13 14:45",
+  "youtube": true
+ },
+ "QVCP": {
+  "title": "This pawn draws against a whole queen. #shorts",
+  "desc": "A bishop's pawn on the seventh row: 1.Qb4+ Ka2 2.Qc3 Kb1 3.Qb3+ Ka1! and 4.Qxc2 is stalemate; leave the pawn, and it becomes a queen. White's king on h8 is too far away to help. Tablebase: every White move here draws.\n\nSend this to someone who thinks a queen always wins.\n\n#chess #chessendgame #chesspuzzle",
+  "tags": "chess, chess shorts, chess endgame, queen vs pawn, stalemate, chess tricks, chess tips",
+  "ig": "This pawn draws against a whole queen. Send this to someone who thinks a queen always wins.\n\n#chess #chessendgame #chesspuzzle #chesstactics #chesstips",
+  "slot_dubai": "2026-12-13 16:45",
+  "youtube": true
+ }
+}
