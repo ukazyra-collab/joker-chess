@@ -1,0 +1,42 @@
+{
+ "RVNT": {
+  "title": "A ROOK vs a KNIGHT: Who Wins? 😳 #shorts",
+  "desc": "A rook against a knight is usually a draw. Here 1.Kb3+! (the rook on a6 gives check) is the only win: 1...Na3 2.Rxa3+ Kb1 3.Kc3 Kc1 4.Ra1#. Tablebase: 1.Kb4+ and 1.Kb5+ are checks too, but they only draw.\n\nDid you know this one?\n\n#chess #chessendgame #chesspuzzle",
+  "tags": "chess, chess shorts, chess endgame, rook vs knight, chess tactics, chess puzzle, chess tips",
+  "ig": "A rook against a knight. White to move. Who wins? Did you know this one?\n\n#chess #chessendgame #chesspuzzle #chesstactics #chesstips",
+  "slot_dubai": "2026-12-14 08:45",
+  "youtube": true
+ },
+ "GREC": {
+  "title": "Three queens around his king. Black to move. Who wins? #shorts",
+  "desc": "White threatens Qc8# and Qxb7#. 1...Qh4# comes first: the queen checks down the h-file, the bishop on c5 covers g1, and White's own pawn blocks g2. Greco's mate. Stockfish: every other Black move loses.\n\nSend this to someone who counts material.\n\n#chess #checkmate #chesspuzzle",
+  "tags": "chess, chess shorts, checkmate, chess puzzle, chess tactics, greco mate, chess tips",
+  "ig": "Three queens around his king. Black to move. Who wins? Send this to someone who counts material.\n\n#chess #checkmate #chesspuzzle #chesstactics #chesstips",
+  "slot_dubai": "2026-12-14 10:45",
+  "youtube": true
+ },
+ "EPF3": {
+  "title": "The earliest en passant is move three. #shorts",
+  "desc": "A pawn needs two moves to reach its fifth row, and en passant is only allowed right after the enemy pawn's two-square move: 1.e4 Nf6 2.e5 d5 3.exd6 e.p. So the earliest en passant is on move three.\n\nDid you know this one?\n\n#chess #chessrules #chessfacts",
+  "tags": "chess, chess shorts, en passant, chess rules, chess facts, chess openings, chess tips",
+  "ig": "The earliest en passant is move three. Did you know this one?\n\n#chess #chessrules #chessfacts #enpassant #chesstips",
+  "slot_dubai": "2026-12-14 12:45",
+  "youtube": true
+ },
+ "PILL": {
+  "title": "Two queens down. White to move. Who wins? #shorts",
+  "desc": "Black threatens 1...Qe1#. 1.Rg3# comes first: the rook checks down the g-file, the bishop on d4 covers g7 and h8, and Black's own rook blocks f8. Pillsbury's mate. Stockfish: every other White move loses.\n\nSend this to someone who never resigns.\n\n#chess #checkmate #chesspuzzle",
+  "tags": "chess, chess shorts, checkmate, chess puzzle, chess tactics, pillsbury mate, chess tips",
+  "ig": "Two queens down. White to move. Who wins? Send this to someone who never resigns.\n\n#chess #checkmate #chesspuzzle #chesstactics #chesstips",
+  "slot_dubai": "2026-12-14 14:45",
+  "youtube": true
+ },
+ "MIRQ": {
+  "title": "Three QUEENS Each, White Moves First: Who Wins? 🤯 #shorts",
+  "desc": "The armies are mirrored, so the first move decides it. 1.Qh5+ checks down the h-file, Black's only answer is 1...Qh6, and 2.Qbxg8# (the queen on g1 guards g8). 1.Qh5+ is the only move that mates in two. With Black to move, 1...Qh4+ 2.Qh3 Qbxg1# mates White the same way.\n\nDid you know this one?\n\n#chess #checkmate #chesspuzzle",
+  "tags": "chess, chess shorts, checkmate, chess puzzle, queens, chess tactics, chess tips",
+  "ig": "Three queens each. White moves first. Who wins? Did you know this one?\n\n#chess #checkmate #chesspuzzle #chesstactics #chesstips",
+  "slot_dubai": "2026-12-14 16:45",
+  "youtube": true
+ }
+}
