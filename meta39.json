@@ -1,0 +1,462 @@
+{
+ "NV2P": {
+  "title": "A knight against two pawns. Who wins? #shorts",
+  "desc": "1.Nc2+ Kb2 2.Nxa3 h2, and the knight can't get back to h1 in time: 3.Nc4+ Kc3 4.Ne5 h1=Q+. Two pawns beat a whole knight.\n\nDid you guess right?\n\n#chess #chessendgame #chesstips",
+  "tags": "chess, chess shorts, chess endgame, knight vs pawns, pawn endgame, chess tips, chess facts",
+  "ig": "A knight against two pawns. Who wins? Did you guess right?\n\n#chess #chessendgame #chesstips #chessfacts #chessforbeginners",
+  "slot_dubai": "2026-12-05 20:45",
+  "youtube": false,
+  "rebuilt_from": "meta28.json",
+  "voice": "kokoro am_michael, open loops (GEN31)"
+ },
+ "PWNM": {
+  "title": "A knight and a pawn against a queen and a rook. White to move. Who wins? #shorts",
+  "desc": "1.g7#. The black king can't take the pawn because the white king guards it, and the knight covers g8.\n\nDid you see it?\n\n#chess #checkmate #chesspuzzle",
+  "tags": "chess, chess shorts, checkmate, chess puzzle, pawn checkmate, chess tactics, chess tips",
+  "ig": "Knight and pawn against queen and rook. Who wins? Did you see it?\n\n#chess #checkmate #chesspuzzle #chesstactics #chesstips",
+  "slot_dubai": "2026-12-05 22:45",
+  "youtube": false,
+  "rebuilt_from": "meta28.json",
+  "voice": "kokoro am_michael, open loops (GEN31)"
+ },
+ "P3NN": {
+  "title": "Three pawns against two knights. Who wins? #shorts",
+  "desc": "Pushing a pawn only draws. 1.Kf7! hits the knight on g8: 1...Ne7 2.g6 Nf6 3.Kxe7, and the pawns walk in. Tablebase: 1.Kf7 is the only winning move.\n\nDid you know this one?\n\n#chess #chessendgame #chesspuzzle",
+  "tags": "chess, chess shorts, chess endgame, pawns vs knights, king activity, chess puzzle, chess tips",
+  "ig": "Three pawns against two knights. Who wins? Did you know this one?\n\n#chess #chessendgame #chesspuzzle #chesstactics #chesstips",
+  "slot_dubai": "2026-12-09 02:45",
+  "youtube": false,
+  "rebuilt_from": "meta33.json",
+  "voice": "kokoro am_michael, open loops (GEN31)"
+ },
+ "SKBQ": {
+  "title": "A bishop against a queen. Who wins? #shorts",
+  "desc": "1.d8=Q only draws (1...Qa5+ 2.Kd7 Qxd8+). 1.Bd1+! is a skewer: 1...Kc3 2.Bxa4 Kd4 3.d8=Q+, and White wins. Tablebase: 1.Bd1+ is the only winning move.\n\nSend this to someone who would make a queen.\n\n#chess #chessendgame #chesspuzzle",
+  "tags": "chess, chess shorts, chess endgame, skewer, bishop vs queen, chess tactics, chess tips",
+  "ig": "A bishop against a queen. Who wins? Send this to someone who would make a queen.\n\n#chess #chessendgame #chesspuzzle #chesstactics #chesstips",
+  "slot_dubai": "2026-12-09 08:45",
+  "youtube": false,
+  "rebuilt_from": "meta33.json",
+  "voice": "kokoro am_michael, open loops (GEN31)"
+ },
+ "UPNK": {
+  "title": "Don't Make a QUEEN Here, Make a KNIGHT 😳 #shorts",
+  "desc": "1.b8=Q? Qh3+ 2.Kg1 Qxe3+ and Black's queen holds the draw. 1.b8=N+! forks the king and the queen: 1...Kb6 2.Nxd7+, and a knight and a pawn beat a lone king. Tablebase: 1.b8=N+ is the only winning move.\n\nDid you know this one?\n\n#chess #chessendgame #chesspuzzle",
+  "tags": "chess, chess shorts, underpromotion, knight fork, chess endgame, chess tactics, chess tips",
+  "ig": "A queen or a knight here. Which wins? Did you know this one?\n\n#chess #chessendgame #chesspuzzle #chesstactics #chesstips",
+  "slot_dubai": "2026-12-09 10:45",
+  "youtube": false,
+  "rebuilt_from": "meta33.json",
+  "voice": "kokoro am_michael, open loops (GEN31)"
+ },
+ "UPRK": {
+  "title": "Make a queen here, and it's a draw. Make a rook, and White wins. #shorts",
+  "desc": "1.f8=Q? is stalemate: the queen takes g7, g8 and h8, the white king takes g6 and h6. 1.f8=R! leaves g7 free: 1...Kg7 2.Kg5 Kh7 3.Rf7+ Kg8 4.Kg6 Kh8 5.Rf8#.\n\nSend this to someone who always makes a queen.\n\n#chess #stalemate #chessendgame",
+  "tags": "chess, chess shorts, underpromotion, stalemate, chess endgame, chess tricks, chess tips",
+  "ig": "A queen draws here. Can a rook win? Send this to someone who always makes a queen.\n\n#chess #stalemate #chessendgame #chesstricks #chessfacts",
+  "slot_dubai": "2026-12-09 12:45",
+  "youtube": false,
+  "rebuilt_from": "meta33.json",
+  "voice": "kokoro am_michael, open loops (GEN31)"
+ },
+ "THQS": {
+  "title": "THREE Queens vs One: Who Wins? 🤯 #shorts",
+  "desc": "The black king has no square and the e4 queen pins g6. 1...Qb1+! Block it (2.Qf1 Qxf1# or 2.Qe1 Qxe1+ 3.Qf1 Qxf1#) and White is mated; take it (2.Qxb1) and Black has no move: stalemate. Three queens up, and it's a draw.\n\nDid you know this one?\n\n#chess #stalemate #chessendgame",
+  "tags": "chess, chess shorts, stalemate, chess tricks, queen sacrifice, chess endgame, chess facts",
+  "ig": "Three queens against one. Black to move. Who wins? Did you know this one?\n\n#chess #stalemate #chessendgame #chesstricks #chessfacts",
+  "slot_dubai": "2026-12-09 14:45",
+  "youtube": false,
+  "rebuilt_from": "meta33.json",
+  "voice": "kokoro am_michael, open loops (GEN31)"
+ },
+ "R3UP": {
+  "title": "Three whole rooks up. Black to move. Who wins? #shorts",
+  "desc": "The black king can't move and the rook on e7 pins g7. 1...Qh3+! 2.Kg1 Qh1+ 3.Kxh1 is stalemate, and so are 2.Kxh3 and 2.gxh3. Every other Black move gets mated.\n\nSend this to someone who never resigns.\n\n#chess #stalemate #chessendgame",
+  "tags": "chess, chess shorts, stalemate, desperado, chess endgame, chess tricks, chess facts",
+  "ig": "Three whole rooks up. Black to move. Who wins? Send this to someone who never resigns.\n\n#chess #stalemate #chessendgame #chesstricks #chessfacts",
+  "slot_dubai": "2026-12-09 16:45",
+  "youtube": false,
+  "rebuilt_from": "meta33.json",
+  "voice": "kokoro am_michael, open loops (GEN31)"
+ },
+ "PRSK": {
+  "title": "Both pawns run. White moves first. Who wins? #shorts",
+  "desc": "1.a7? h2 2.a8=Q h1=Q+ is a skewer on the long diagonal: the new queen falls. Only 1.Kf3! wins: 1...h2 2.Kg2 h1=Q+ 3.Kxh1, and the a-pawn walks in. Tablebase: every other White move loses.\n\nDid you know this one?\n\n#chess #chessendgame #chesspuzzle",
+  "tags": "chess, chess shorts, pawn race, skewer, chess endgame, chess puzzle, chess tips",
+  "ig": "Both pawns run. White moves first. Who wins? Did you know this one?\n\n#chess #chessendgame #chesspuzzle #chesstactics #chesstips",
+  "slot_dubai": "2026-12-09 18:45",
+  "youtube": false,
+  "rebuilt_from": "meta33.json",
+  "voice": "kokoro am_michael, open loops (GEN31)"
+ },
+ "QQRP": {
+  "title": "A queen and a rook up. Black to move. Who wins? #shorts",
+  "desc": "White threatens mate, so Black checks: 1...Qe1+ 2.Kh2 Qh4+ 3.Kg1 Qe1+. Nothing can block, and every other Black move gets mated. A draw by repetition.\n\nSend this to someone who thinks a queen up always wins.\n\n#chess #perpetualcheck #chessendgame",
+  "tags": "chess, chess shorts, perpetual check, chess endgame, chess tricks, draw, chess tips",
+  "ig": "A queen and a rook up. Black to move. Who wins? Send this to someone who thinks a queen up always wins.\n\n#chess #perpetualcheck #chessendgame #chesstricks #chesstips",
+  "slot_dubai": "2026-12-09 20:45",
+  "youtube": false,
+  "rebuilt_from": "meta33.json",
+  "voice": "kokoro am_michael, open loops (GEN31)"
+ },
+ "QVRN": {
+  "title": "A queen against a rook and a knight. Who wins? #shorts",
+  "desc": "Only one move wins, and it isn't a check: 1.Qe4! pins the rook on c2 to the king on b1. 1...Nf2 2.Qxc2+ Ka1 3.Qc1#. Tablebase: 1.Qe4 is the only winning move.\n\nDid you know this one?\n\n#chess #chessendgame #chesspuzzle",
+  "tags": "chess, chess shorts, chess endgame, pin, queen vs rook, chess tactics, chess puzzle",
+  "ig": "A queen against a rook and a knight. Who wins? Did you know this one?\n\n#chess #chessendgame #chesspuzzle #chesstactics #chesstips",
+  "slot_dubai": "2026-12-09 22:45",
+  "youtube": false,
+  "rebuilt_from": "meta33.json",
+  "voice": "kokoro am_michael, open loops (GEN31)"
+ },
+ "THQP": {
+  "title": "Three queens up, and Black still draws. #shorts",
+  "desc": "1...Qe2+ 2.Kg1 Qe1+ 3.Kg2 Qe2+: the checks never end, nothing can block, and 2.Kh3 or 2.Kh1 get mated. A draw by repetition against three queens.\n\nSend this to someone who would resign as Black.\n\n#chess #perpetualcheck #chessendgame",
+  "tags": "chess, chess shorts, perpetual check, chess endgame, chess tricks, draw, chess facts",
+  "ig": "Three queens up, and Black still draws. How? Send this to someone who would resign as Black.\n\n#chess #perpetualcheck #chessendgame #chesstricks #chessfacts",
+  "slot_dubai": "2026-12-10 00:45",
+  "youtube": false,
+  "rebuilt_from": "meta33.json",
+  "voice": "kokoro am_michael, open loops (GEN31)"
+ },
+ "R5V5": {
+  "title": "Five ROOKS Each, White Moves First: Who Wins? 🤯 #shorts",
+  "desc": "The armies are mirrored, so whoever moves first decides it. 1.Ra3+ checks along the open a-file, Black's only answer is 1...Ra6, and 2.Rxa6# (the rook on b1 covers b7). With Black to move, 1...Ra6+ 2.Ra3 Rxa3# mates White the same way. Stockfish: 1.Ra3+ is the only mate.\n\nDid you know this one?\n\n#chess #checkmate #chessendgame",
+  "tags": "chess, chess shorts, chess puzzle, checkmate, rooks, first move, chess tactics",
+  "ig": "Five rooks each. White moves first. Who wins? Did you know this one?\n\n#chess #checkmate #chessendgame #chesstricks #chesstips",
+  "slot_dubai": "2026-12-10 02:45",
+  "youtube": false,
+  "rebuilt_from": "meta34.json",
+  "voice": "kokoro am_michael, open loops (GEN31)"
+ },
+ "K12D": {
+  "title": "How many knights cover the whole board? #shorts",
+  "desc": "Twelve. A knight attacks at most eight squares, and eleven knights always leave a square uncovered. With twelve (b6 c2 c3 c5 c6 d3 e6 f3 f4 f6 f7 g3) every square is taken or attacked, and twelve is the minimum.\n\nSend this to someone who loves knights.\n\n#chess #chesspuzzle #chessfacts",
+  "tags": "chess, chess shorts, chess puzzle, knights, chess math, chess facts, chess tips",
+  "ig": "How many knights cover the whole board? Send this to someone who loves knights.\n\n#chess #chesspuzzle #chessfacts #chessmath #chesstips",
+  "slot_dubai": "2026-12-10 08:45",
+  "youtube": false,
+  "rebuilt_from": "meta34.json",
+  "voice": "kokoro am_michael, open loops (GEN31)"
+ },
+ "P3BB": {
+  "title": "Three pawns against two bishops. Who wins? #shorts",
+  "desc": "1.e8=Q? Bxe8 only draws. 1.f6! first: 1...Bd1 2.g6 Bc2 3.f7 Bb1 4.e8=Q, and two bishops can't stop three pawns. Tablebase: 1.f6 is the only winning move, and every promotion draws.\n\nDid you know this one?\n\n#chess #chessendgame #chesspuzzle",
+  "tags": "chess, chess shorts, chess endgame, pawns vs bishops, quiet move, chess puzzle, chess tips",
+  "ig": "Three pawns against two bishops. Who wins? Did you know this one?\n\n#chess #chessendgame #chesspuzzle #chesstactics #chesstips",
+  "slot_dubai": "2026-12-10 10:45",
+  "youtube": false,
+  "rebuilt_from": "meta34.json",
+  "voice": "kokoro am_michael, open loops (GEN31)"
+ },
+ "UPB2": {
+  "title": "A queen draws here. A bishop wins. #shorts",
+  "desc": "1.f8=Q? and 1.f8=R? are stalemate: the knight on g8 is pinned on the eighth row, and the white king covers g7 and h7. 1.f8=B! leaves the knight free: 1...Nf6 2.Kxf6 Kg8 3.Ke7 Kh7 4.Kf7 Kh8 5.Bg7+ Kh7 6.Bg6#. Tablebase: f8=B wins fastest (f8=N wins too, much slower).\n\nSend this to someone who always makes a queen.\n\n#chess #checkmate #chessendgame",
+  "tags": "chess, chess shorts, underpromotion, stalemate, chess endgame, two bishops, chess tips",
+  "ig": "A queen draws here. Why does a bishop win? Send this to someone who always makes a queen.\n\n#chess #checkmate #chessendgame #chesstricks #chesstips",
+  "slot_dubai": "2026-12-10 12:45",
+  "youtube": false,
+  "rebuilt_from": "meta34.json",
+  "voice": "kokoro am_michael, open loops (GEN31)"
+ },
+ "QQMT": {
+  "title": "Both Sides Make a QUEEN: Who Wins? 😳 #shorts",
+  "desc": "1.e8=Q a1=Q 2.Qh5#: the white king covers g2, g3 and g4, and the queen checks down the h-file. Tablebase: 1.e8=Q is the only winning move (1...Kh2 or 1...Kh4 are mated a move later); three king moves draw, everything else loses.\n\nDid you know this one?\n\n#chess #checkmate #chessendgame",
+  "tags": "chess, chess shorts, pawn race, promotion, checkmate, chess endgame, chess tips",
+  "ig": "Both sides make a queen. Who wins? Did you know this one?\n\n#chess #checkmate #chessendgame #chesstricks #chesstips",
+  "slot_dubai": "2026-12-10 14:45",
+  "youtube": false,
+  "rebuilt_from": "meta34.json",
+  "voice": "kokoro am_michael, open loops (GEN31)"
+ },
+ "KBPM": {
+  "title": "A bishop can never mate a lone king. #shorts",
+  "desc": "A king and a bishop alone only draw. Here Black's own pawn blocks h7: 1.Be5# (the white king covers g7 and g8). Without the pawn, 1.Be5+ Kh7 and the king walks out.\n\nSend this to someone who thinks a bishop can't mate.\n\n#chess #checkmate #chessendgame",
+  "tags": "chess, chess shorts, checkmate, bishop, chess rules, chess endgame, chess tips",
+  "ig": "Can a bishop ever mate a lone king? Send this to someone who thinks a bishop can't mate.\n\n#chess #checkmate #chessendgame #chesstricks #chesstips",
+  "slot_dubai": "2026-12-10 16:45",
+  "youtube": false,
+  "rebuilt_from": "meta34.json",
+  "voice": "kokoro am_michael, open loops (GEN31)"
+ },
+ "P5Q": {
+  "title": "Five pawns against a queen. Who wins? #shorts",
+  "desc": "1.e6? Qe7+ only draws. 1.g7! wins: 1...Qd2+ 2.Kg6 Qxd5 3.Kh7 Qd7 4.Kh8, the king hides in the corner, 4...Qxf5 5.g8=Q+. Stockfish: 1.g7 is the only winning move.\n\nDid you know this one?\n\n#chess #chessendgame #chesspuzzle",
+  "tags": "chess, chess shorts, chess endgame, pawns vs queen, chess puzzle, chess tactics, chess tips",
+  "ig": "Five pawns against a queen. Who wins? Did you know this one?\n\n#chess #chessendgame #chesspuzzle #chesstactics #chesstips",
+  "slot_dubai": "2026-12-10 18:45",
+  "youtube": false,
+  "rebuilt_from": "meta34.json",
+  "voice": "kokoro am_michael, open loops (GEN31)"
+ },
+ "B2SD": {
+  "title": "Two whole bishops up, and it's a draw. #shorts",
+  "desc": "Both white bishops stand on light squares, so they can never check a king on a dark square, and no series of legal moves can end in checkmate: a dead position, drawn at once (FIDE Laws 5.2.2). With one bishop on each colour, White wins.\n\nSend this to someone who thinks two bishops always win.\n\n#chess #chessrules #chessfacts",
+  "tags": "chess, chess shorts, chess rules, dead position, bishops, draw, chess facts",
+  "ig": "Two whole bishops up, and it's a draw. Why? Send this to someone who thinks two bishops always win.\n\n#chess #chessrules #chessfacts #chessendgame #chesstips",
+  "slot_dubai": "2026-12-10 20:45",
+  "youtube": false,
+  "rebuilt_from": "meta34.json",
+  "voice": "kokoro am_michael, open loops (GEN31)"
+ },
+ "BPSK": {
+  "title": "One step from a queen. Who wins? #shorts",
+  "desc": "1.g8=Q a1=Q 2.Qg1+ Kd2 (2...Ke2 is the same) 3.Qxa1: the check on the first row is a skewer. Tablebase: 1.g8=Q is the only winning move; the king moves draw.\n\nDid you know this one?\n\n#chess #chessendgame #chesspuzzle",
+  "tags": "chess, chess shorts, pawn race, skewer, promotion, chess endgame, chess tips",
+  "ig": "One step from a queen. Who wins? Did you know this one?\n\n#chess #chessendgame #chesspuzzle #chesstactics #chesstips",
+  "slot_dubai": "2026-12-10 22:45",
+  "youtube": false,
+  "rebuilt_from": "meta34.json",
+  "voice": "kokoro am_michael, open loops (GEN31)"
+ },
+ "P3RN": {
+  "title": "Three pawns or a rook and a knight? #shorts",
+  "desc": "1.a7? only draws. 1.c7! wins: 1...Ra2+ 2.Kb6 Nc6 3.bxc6 Rb2+ 4.Ka7 Rb1 5.c8=Q. Tablebase: 1.c7 is the only winning move.\n\nSend this to someone who trusts the rook.\n\n#chess #chessendgame #chesspuzzle",
+  "tags": "chess, chess shorts, chess endgame, pawns vs pieces, chess puzzle, chess tactics, chess tips",
+  "ig": "Three pawns or a rook and a knight. Who wins? Send this to someone who trusts the rook.\n\n#chess #chessendgame #chesspuzzle #chesstactics #chesstips",
+  "slot_dubai": "2026-12-11 00:45",
+  "youtube": false,
+  "rebuilt_from": "meta34.json",
+  "voice": "kokoro am_michael, open loops (GEN31)"
+ },
+ "S204": {
+  "title": "How many squares are on a chessboard? #shorts",
+  "desc": "204. The 64 small ones are only the start: 49 squares of two by two, 36 of three by three, then 25, 16, 9, 4 and the whole board. 64 + 49 + 36 + 25 + 16 + 9 + 4 + 1 = 204.\n\nDid you know this one?\n\n#chess #chesspuzzle #chessfacts",
+  "tags": "chess, chess shorts, chess puzzle, chess math, chessboard, squares, chess facts",
+  "ig": "How many squares are on a chessboard? Did you know this one?\n\n#chess #chesspuzzle #chessfacts #chessmath #chesstips",
+  "slot_dubai": "2026-12-11 02:45",
+  "youtube": false,
+  "rebuilt_from": "meta35.json",
+  "voice": "kokoro am_michael, open loops (GEN31)"
+ },
+ "K16F": {
+  "title": "How many kings fit without attacking each other? #shorts",
+  "desc": "Sixteen. A king guards every square around it. Split the board into sixteen boxes of two by two: two kings in one box always touch, so each box holds one king at most. Kings on a1, a3, a5, a7, c1 ... g7 fill all sixteen.\n\nSend this to someone who loves chess puzzles.\n\n#chess #chesspuzzle #chessfacts",
+  "tags": "chess, chess shorts, chess puzzle, chess math, kings, chess facts, chess tips",
+  "ig": "How many kings fit without attacking each other? Send this to someone who loves chess puzzles.\n\n#chess #chesspuzzle #chessfacts #chessmath #chesstips",
+  "slot_dubai": "2026-12-11 08:45",
+  "youtube": false,
+  "rebuilt_from": "meta35.json",
+  "voice": "kokoro am_michael, open loops (GEN31)"
+ },
+ "PSKQ": {
+  "title": "A Pawn vs a Whole QUEEN: Who Wins? 😳 #shorts",
+  "desc": "1.a8=Q+ checks along the long diagonal, and the black queen on h1 stands right behind the king: 1...Kd6 2.Qxh1, the skewer. Tablebase: 1.a8=Q+ is the only winning move.\n\nDid you know this one?\n\n#chess #chessendgame #chesspuzzle",
+  "tags": "chess, chess shorts, skewer, promotion, pawn vs queen, chess endgame, chess tips",
+  "ig": "A pawn against a whole queen. Who wins? Did you know this one?\n\n#chess #chessendgame #chesspuzzle #chesstactics #chesstips",
+  "slot_dubai": "2026-12-11 10:45",
+  "youtube": false,
+  "rebuilt_from": "meta35.json",
+  "voice": "kokoro am_michael, open loops (GEN31)"
+ },
+ "B3DR": {
+  "title": "A bishop and three pawns up. Who wins? #shorts",
+  "desc": "A draw. The bishop walks on light squares and the corner h8 is dark, so the king can never be driven out. 1.h7 Kxh7, and 1.Bf5 is stalemate. Tablebase: all twelve white moves draw.\n\nSend this to someone who trusts the extra pieces.\n\n#chess #chessendgame #chesspuzzle",
+  "tags": "chess, chess shorts, wrong bishop, stalemate, chess endgame, draw, chess tips",
+  "ig": "A bishop and three pawns up. Who wins? Send this to someone who trusts the extra pieces.\n\n#chess #chessendgame #chesspuzzle #chesstactics #chesstips",
+  "slot_dubai": "2026-12-11 12:45",
+  "youtube": false,
+  "rebuilt_from": "meta35.json",
+  "voice": "kokoro am_michael, open loops (GEN31)"
+ },
+ "P4RB": {
+  "title": "Four pawns against a rook and a bishop. Who wins? #shorts",
+  "desc": "1.g6? Bxg6 only draws. 1.f7! wins: the light bishop can never cover f8. 1...Kb2 2.f8=Q Rb7 3.Qxf5. Stockfish: 1.f7 is the only winning move.\n\nDid you know this one?\n\n#chess #chessendgame #chesspuzzle",
+  "tags": "chess, chess shorts, chess endgame, pawns vs pieces, chess puzzle, chess tactics, chess tips",
+  "ig": "Four pawns against a rook and a bishop. Who wins? Did you know this one?\n\n#chess #chessendgame #chesspuzzle #chesstactics #chesstips",
+  "slot_dubai": "2026-12-11 14:45",
+  "youtube": false,
+  "rebuilt_from": "meta35.json",
+  "voice": "kokoro am_michael, open loops (GEN31)"
+ },
+ "QV2P": {
+  "title": "A QUEEN vs Two Pawns: Who Wins? 🤯 #shorts",
+  "desc": "A draw. A quiet queen move loses: 1.Qg4? b1=Q+. So the queen starts checking: 1.Qc5+ Kb3 2.Qd5+ Ka3 3.Qc5+, and the checks never end. Tablebase: a draw; the checks from e3, g3, c5 and g7 hold it (so do the king steps Ke2, Kf2, Kg2), everything else loses, even 1.Qd4+? Kxd4.\n\nSend this to someone who thinks a queen always wins.\n\n#chess #chessendgame #chesspuzzle",
+  "tags": "chess, chess shorts, perpetual check, queen vs pawns, chess endgame, draw, chess tips",
+  "ig": "A whole queen against two pawns. Who wins? Send this to someone who thinks a queen always wins.\n\n#chess #chessendgame #chesspuzzle #chesstactics #chesstips",
+  "slot_dubai": "2026-12-11 16:45",
+  "youtube": false,
+  "rebuilt_from": "meta35.json",
+  "voice": "kokoro am_michael, open loops (GEN31)"
+ },
+ "BRQ4": {
+  "title": "Four queens up. Black to move. Who wins? #shorts",
+  "desc": "Black. 1...Re1# at once: White's own pawns on f2, g2 and h2 box the king in, and none of the four queens can get back to the first row. Every other black move loses.\n\nDid you know this one?\n\n#chess #checkmate #chessendgame",
+  "tags": "chess, chess shorts, checkmate, back rank, four queens, chess tactics, chess tips",
+  "ig": "Four queens up. Black to move. Who wins? Did you know this one?\n\n#chess #checkmate #chessendgame #chesstricks #chesstips",
+  "slot_dubai": "2026-12-11 18:45",
+  "youtube": false,
+  "rebuilt_from": "meta35.json",
+  "voice": "kokoro am_michael, open loops (GEN31)"
+ },
+ "RVQR": {
+  "title": "This rook beats a whole queen. #shorts",
+  "desc": "Black to move. 1...Ra4+ checks along the fourth row, the king has to step off it, and 2...Rxh4 takes the queen. Tablebase: 1...Ra4+ is the only winning move; the other twenty lose.\n\nSend this to someone who thinks a queen always wins.\n\n#chess #chessendgame #chesspuzzle",
+  "tags": "chess, chess shorts, skewer, rook vs queen, chess endgame, chess tactics, chess tips",
+  "ig": "Can this rook beat a whole queen? Send this to someone who thinks a queen always wins.\n\n#chess #chessendgame #chesspuzzle #chesstactics #chesstips",
+  "slot_dubai": "2026-12-11 20:45",
+  "youtube": false,
+  "rebuilt_from": "meta35.json",
+  "voice": "kokoro am_michael, open loops (GEN31)"
+ },
+ "RKBX": {
+  "title": "King and rook mate any lone king. #shorts",
+  "desc": "1.Kf5 Kh7 2.Kf6 Kh8 3.Rh6+ Kg8 4.Rh3 Kf8 5.Rh8#. The white king walks up, the black king is stuck on the edge, and the rook mates on the back row. Mate in five.\n\nDid you know this one?\n\n#chess #checkmate #chessendgame",
+  "tags": "chess, chess shorts, checkmate, rook mate, chess endgame, chess basics, chess tips",
+  "ig": "Can king and rook mate any lone king? Did you know this one?\n\n#chess #checkmate #chessendgame #chesstricks #chesstips",
+  "slot_dubai": "2026-12-11 22:45",
+  "youtube": false,
+  "rebuilt_from": "meta35.json",
+  "voice": "kokoro am_michael, open loops (GEN31)"
+ },
+ "P4RN": {
+  "title": "Four pawns against a rook and a knight. Who wins? #shorts",
+  "desc": "1.b7? Rc2 2.b8=Q+ Nxb8 3.Kxb8 only draws. 1.c6! kicks the knight away: 1...Nf8 2.b7 Ra2 3.a6 Rc2 4.c7, and the rook can't stop them all. Stockfish: 1.c6 is the only winning move.\n\nSend this to someone who trusts the rook.\n\n#chess #chessendgame #chesspuzzle",
+  "tags": "chess, chess shorts, chess endgame, pawns vs pieces, chess puzzle, chess tactics, chess tips",
+  "ig": "Four pawns against rook and knight. Who wins? Send this to someone who trusts the rook.\n\n#chess #chessendgame #chesspuzzle #chesstactics #chesstips",
+  "slot_dubai": "2026-12-12 00:45",
+  "youtube": false,
+  "rebuilt_from": "meta35.json",
+  "voice": "kokoro am_michael, open loops (GEN31)"
+ },
+ "B8DM": {
+  "title": "How many bishops guard every square? #shorts",
+  "desc": "Eight. A bishop only sees its own diagonals, and eight bishops on one middle file (d1 to d8) hit or hold every square. With seven (d1 to d7), d8 and h4 stay free, and no seven bishops can ever cover the whole board.\n\nDid you know this one?\n\n#chess #chesspuzzle #chessfacts",
+  "tags": "chess, chess shorts, chess puzzle, chess math, bishops, chess facts, chess tips",
+  "ig": "How many bishops guard every square? Did you know this one?\n\n#chess #chesspuzzle #chessfacts #chessmath #chesstips",
+  "slot_dubai": "2026-12-12 02:45",
+  "youtube": false,
+  "rebuilt_from": "meta36.json",
+  "voice": "kokoro am_michael, open loops (GEN31)"
+ },
+ "CSE4": {
+  "title": "The earliest you can castle is move four. #shorts",
+  "desc": "Castling needs the squares between the king and the rook empty: a pawn move frees the bishop, then the knight and the bishop leave. 1.e4 e5 2.Nf3 Nf6 3.Bc4 Bc5 4.O-O O-O. Castling queenside takes one move more.\n\nSend this to someone who castles late.\n\n#chess #chessfacts #chessrules",
+  "tags": "chess, chess shorts, castling, chess facts, chess rules, chess openings, chess tips",
+  "ig": "You can castle on move four. Why not sooner? Send this to someone who castles late.\n\n#chess #chessfacts #chessrules #chessrecords #chesstips",
+  "slot_dubai": "2026-12-12 08:45",
+  "youtube": false,
+  "rebuilt_from": "meta36.json",
+  "voice": "kokoro am_michael, open loops (GEN31)"
+ },
+ "K9DM": {
+  "title": "How many kings guard every square? #shorts",
+  "desc": "Nine. A king guards only the squares around it, and a1, d1, g1, a4, d4, g4, a7, d7 and g7 are too far apart for one king to guard two of them. Kings on b2, e2, h2, b5, e5, h5, b8, e8 and h8 guard all 64.\n\nDid you know this one?\n\n#chess #chesspuzzle #chessfacts",
+  "tags": "chess, chess shorts, chess puzzle, chess math, kings, chess facts, chess tips",
+  "ig": "How many kings guard every square? Did you know this one?\n\n#chess #chesspuzzle #chessfacts #chessmath #chesstips",
+  "slot_dubai": "2026-12-12 10:45",
+  "youtube": false,
+  "rebuilt_from": "meta36.json",
+  "voice": "kokoro am_michael, open loops (GEN31)"
+ },
+ "P2RB": {
+  "title": "Two pawns against a rook and a bishop. Who wins? #shorts",
+  "desc": "1.g8=Q? Rxg8 2.Kxg8 Bxf6 is only a draw. 1.f7! first: it hits the rook, 1...Bh4 2.fxe8=Q, and g8 is next. Tablebase: 1.f7 is the only winning move.\n\nSend this to someone who would promote right away.\n\n#chess #chessendgame #chesspuzzle",
+  "tags": "chess, chess shorts, chess endgame, pawns vs pieces, chess puzzle, chess tactics, chess tips",
+  "ig": "Two pawns against a rook and a bishop. Who wins? Send this to someone who would promote right away.\n\n#chess #chessendgame #chesspuzzle #chesstactics #chesstips",
+  "slot_dubai": "2026-12-12 12:45",
+  "youtube": false,
+  "rebuilt_from": "meta36.json",
+  "voice": "kokoro am_michael, open loops (GEN31)"
+ },
+ "RETI": {
+  "title": "The KING Is Too Far From Both Pawns: Who Wins? 🤯 #shorts",
+  "desc": "Richard Reti's study (1921). 1.Kg7! h4 2.Kf6: walking down the diagonal, the king chases both pawns at once. 2...Kb6 3.Ke5 Kxc6 4.Kf4 catches the h-pawn, and 2...h3 3.Ke7 h2 4.c7 makes a queen too. Tablebase: 1.Kg7 is the only move that draws.\n\nDid you know this one?\n\n#chess #chessendgame #chesspuzzle",
+  "tags": "chess, chess shorts, reti study, king and pawn endgame, chess endgame, chess studies, chess tips",
+  "ig": "White's king is far from both pawns. Who wins? Did you know this one?\n\n#chess #chessendgame #chesspuzzle #chesstactics #chesstips",
+  "slot_dubai": "2026-12-12 14:45",
+  "youtube": false,
+  "rebuilt_from": "meta36.json",
+  "voice": "kokoro am_michael, open loops (GEN31)"
+ },
+ "ARB1": {
+  "title": "A Whole ARMY Up, Black to Move: Who Wins? 😳 #shorts",
+  "desc": "Black: 1...Rh2#. The knight on f3 covers g1 and guards h2, and the rook on h2 covers g2: the Arabian mate. White's whole army never gets a move. Every other Black move loses.\n\nSend this to someone who counts material.\n\n#chess #checkmate #chessendgame",
+  "tags": "chess, chess shorts, checkmate, arabian mate, chess tactics, chess puzzle, chess tips",
+  "ig": "A whole army up. Black to move. Who wins? Send this to someone who counts material.\n\n#chess #checkmate #chessendgame #chesstricks #chesstips",
+  "slot_dubai": "2026-12-12 16:45",
+  "youtube": false,
+  "rebuilt_from": "meta36.json",
+  "voice": "kokoro am_michael, open loops (GEN31)"
+ },
+ "EPLT": {
+  "title": "His own rooks get this king mated. #shorts",
+  "desc": "1.Qe6#: the queen covers d7, e7 and f7, and the king's own rooks on d8 and f8 take his last squares. It's called the epaulette mate. Stockfish: Qe6 is the only mate.\n\nDid you know this one?\n\n#chess #checkmate #chessendgame",
+  "tags": "chess, chess shorts, checkmate, epaulette mate, chess patterns, chess tactics, chess tips",
+  "ig": "How do his rooks get this king mated? Did you know this one?\n\n#chess #checkmate #chessendgame #chesstricks #chesstips",
+  "slot_dubai": "2026-12-12 18:45",
+  "youtube": false,
+  "rebuilt_from": "meta36.json",
+  "voice": "kokoro am_michael, open loops (GEN31)"
+ },
+ "S16R": {
+  "title": "Sixteen pieces cannot stop this rook. #shorts",
+  "desc": "1.Rd8#. The bishop on g5 guards d8 through e7, Black's own bishop on f8 and pawn on f7 box the king in, and none of the other fifteen black pieces can take the rook.\n\nSend this to someone who trusts numbers.\n\n#chess #checkmate #chessendgame",
+  "tags": "chess, chess shorts, checkmate, chess puzzle, chess tactics, chess tricks, chess tips",
+  "ig": "Can sixteen pieces stop this one rook? Send this to someone who trusts numbers.\n\n#chess #checkmate #chessendgame #chesstricks #chesstips",
+  "slot_dubai": "2026-12-12 20:45",
+  "youtube": false,
+  "rebuilt_from": "meta36.json",
+  "voice": "kokoro am_michael, open loops (GEN31)"
+ },
+ "B2MT": {
+  "title": "Two bishops can mate a lone king. #shorts",
+  "desc": "Careful: 1.Kf7?? is stalemate. 1.Kg6 Kg8 2.Bh6 Kh8 3.Bg7+ Kg8 4.Ba2#: the light bishop checks from a2, the dark one and the king take every other square.\n\nDid you know this one?\n\n#chess #checkmate #chessendgame",
+  "tags": "chess, chess shorts, checkmate, two bishops, chess endgame, basic mates, chess tips",
+  "ig": "Can two bishops mate a lone king? Did you know this one?\n\n#chess #checkmate #chessendgame #chesstricks #chesstips",
+  "slot_dubai": "2026-12-12 22:45",
+  "youtube": false,
+  "rebuilt_from": "meta36.json",
+  "voice": "kokoro am_michael, open loops (GEN31)"
+ },
+ "FPRR": {
+  "title": "A pawn can become a queen on move five. #shorts",
+  "desc": "A pawn has six squares to go: two on its first move, then one per move, so five moves is the minimum. 1.e4 d5 2.exd5 c6 3.dxc6 Nf6 4.cxb7 Nbd7 5.bxa8=Q.\n\nSend this to someone who thinks pawns are slow.\n\n#chess #chessfacts #chessrules",
+  "tags": "chess, chess shorts, chess facts, promotion, chess records, chess openings, chess tips",
+  "ig": "A pawn becomes a queen by move five? Send this to someone who thinks pawns are slow.\n\n#chess #chessfacts #chessrules #chessrecords #chesstips",
+  "slot_dubai": "2026-12-13 00:45",
+  "youtube": false,
+  "rebuilt_from": "meta36.json",
+  "voice": "kokoro am_michael, open loops (GEN31)"
+ },
+ "KRAB": {
+  "title": "This is castling. Up the board. #shorts",
+  "desc": "1.e8=R Kg2 2.castles up the e-file (king e1 to e3, rook e8 to e2): checkmate. Tim Krabbé's 1972 problem (the idea is called Pam-Krabbé castling) used the old castling rule, which never said the king and the rook must stand on the first row. Today the FIDE Laws say castling is a move along the player's first rank.\n\nDid you know this one?\n\n#chess #chessrules #chessfacts",
+  "tags": "chess, chess shorts, castling, chess rules, chess facts, chess history, chess tips",
+  "ig": "Castling up the board. Is it legal? Did you know this one?\n\n#chess #chessrules #chessfacts #castling #chesstips",
+  "slot_dubai": "2026-12-13 08:45",
+  "youtube": false,
+  "rebuilt_from": "meta37.json",
+  "voice": "kokoro am_michael, open loops (GEN31)"
+ },
+ "NTLP": {
+  "title": "Take this pawn, and it's a draw. #shorts",
+  "desc": "1.Qxa2?? is stalemate: the black king on h8 has no square, because the queen and the king on g6 cover g8, g7 and h7. White had four mates in one instead: Qf8#, Qe8#, Qg7# and Qh7#. Tablebase: after Qxa2 it's a draw.\n\nSend this to someone who grabs every pawn.\n\n#chess #stalemate #checkmate",
+  "tags": "chess, chess shorts, stalemate, checkmate, chess endgame, chess tricks, chess tips",
+  "ig": "Take this pawn, and it's a draw. Why? Send this to someone who grabs every pawn.\n\n#chess #stalemate #checkmate #chesstricks #chesstips",
+  "slot_dubai": "2026-12-13 12:45",
+  "youtube": false,
+  "rebuilt_from": "meta37.json",
+  "voice": "kokoro am_michael, open loops (GEN31)"
+ },
+ "QVBS": {
+  "title": "QUEEN vs BISHOP: Who Wins? 😳 #shorts",
+  "desc": "Black to move: 1...Bb3+! The queen on g8 stands behind her king on the same diagonal: 2.Kd6 Bxg8, and a king and a bishop can't mate. A draw. Tablebase: 1...Bb3+ is the only move that saves Black (even 1...Bf3+ loses).\n\nDid you know this one?\n\n#chess #chessendgame #chesspuzzle",
+  "tags": "chess, chess shorts, chess endgame, skewer, chess tactics, chess puzzle, chess tips",
+  "ig": "A whole queen against a bishop. Black to move. Who wins? Did you know this one?\n\n#chess #chessendgame #chesspuzzle #chesstactics #chesstips",
+  "slot_dubai": "2026-12-13 14:45",
+  "youtube": false,
+  "rebuilt_from": "meta37.json",
+  "voice": "kokoro am_michael, open loops (GEN31)"
+ },
+ "QVCP": {
+  "title": "This pawn draws against a whole queen. #shorts",
+  "desc": "A bishop's pawn on the seventh row: 1.Qb4+ Ka2 2.Qc3 Kb1 3.Qb3+ Ka1! and 4.Qxc2 is stalemate; leave the pawn, and it becomes a queen. White's king on h8 is too far away to help. Tablebase: every White move here draws.\n\nSend this to someone who thinks a queen always wins.\n\n#chess #chessendgame #chesspuzzle",
+  "tags": "chess, chess shorts, chess endgame, queen vs pawn, stalemate, chess tricks, chess tips",
+  "ig": "This pawn draws against a whole queen. How? Send this to someone who thinks a queen always wins.\n\n#chess #chessendgame #chesspuzzle #chesstactics #chesstips",
+  "slot_dubai": "2026-12-13 16:45",
+  "youtube": false,
+  "rebuilt_from": "meta37.json",
+  "voice": "kokoro am_michael, open loops (GEN31)"
+ }
+}
