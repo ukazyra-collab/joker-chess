@@ -1,0 +1,42 @@
+{
+ "KNA8": {
+  "title": "A knight in one corner. How many moves to the other? #shorts",
+  "desc": "From a1 a knight reaches 2 squares in one move, 9 new ones in two, 20 in three, 21 in four and 10 in five. Only h8 needs six moves (a1-b3-c1-e2-f4-g6-h8), and no other square is that far.\n\nDid you know this one?\n\n#chess #chessfacts #chesstips",
+  "tags": "chess, chess shorts, chess facts, knight moves, chess puzzle, chess tips",
+  "ig": "A knight in one corner. How many moves to the other? Did you know this one?\n\n#chess #chessfacts #chesstips #knight #chesspuzzle",
+  "slot_dubai": "2026-12-15 08:45",
+  "youtube": true
+ },
+ "SWQT": {
+  "title": "A queen and two rooks down. White to move. Who wins? #shorts",
+  "desc": "Black threatens 1...Qe1#. 1.Qe6# comes first: the queen checks in front of the king, the pawn on d5 guards her, and Black's own rooks block d8 and f8. The swallow's tail mate. Stockfish: every other White move loses.\n\nSend this to someone who never resigns.\n\n#chess #checkmate #chesspuzzle",
+  "tags": "chess, chess shorts, checkmate, chess puzzle, swallows tail mate, chess tactics, chess tips",
+  "ig": "A queen and two rooks down. White to move. Who wins? Send this to someone who never resigns.\n\n#chess #checkmate #chesspuzzle #chesstactics #chesstips",
+  "slot_dubai": "2026-12-15 10:45",
+  "youtube": true
+ },
+ "MIRR": {
+  "title": "Two ROOKS and Two KNIGHTS Each: Who Wins? 🤯 #shorts",
+  "desc": "The armies are mirrored, so the first move decides it. 1.Nf5+ leaves the king only h5, and 2.Rg5# mates (the knight on f3 guards g5). 1.Nf5+ is the only move that mates in two. With Black to move, 1...Nf4+ 2.Kh4 Rg4# mates White the same way.\n\nDid you know this one?\n\n#chess #checkmate #chesspuzzle",
+  "tags": "chess, chess shorts, checkmate, chess puzzle, rooks and knights, chess tactics, chess tips",
+  "ig": "Two rooks and two knights each. White moves first. Who wins? Did you know this one?\n\n#chess #checkmate #chesspuzzle #chesstactics #chesstips",
+  "slot_dubai": "2026-12-15 12:45",
+  "youtube": true
+ },
+ "LOLQ": {
+  "title": "THREE QUEENS vs ONE: Who Wins? 😳 #shorts",
+  "desc": "Black threatens 1...Qb1#. 1.Qg7# comes first: the pawn on f6 guards the queen, and Black's own rook blocks f8. Lolli's mate. Stockfish: every other White move loses.\n\nSend this to someone who counts queens.\n\n#chess #checkmate #chesspuzzle",
+  "tags": "chess, chess shorts, checkmate, chess puzzle, lollis mate, chess tactics, chess tips",
+  "ig": "Black has three queens. White has one. Who wins? Send this to someone who counts queens.\n\n#chess #checkmate #chesspuzzle #chesstactics #chesstips",
+  "slot_dubai": "2026-12-15 14:45",
+  "youtube": true
+ },
+ "HOOK": {
+  "title": "Two queens against a rook and knight. White to move. Who wins? #shorts",
+  "desc": "Black threatens 1...Qc1#. 1.Rd8# comes first: the knight on f7 guards the rook, the pawn on e6 guards the knight and covers d7, and Black's own pawn blocks e7. The hook mate. Stockfish: every other White move loses.\n\nDid you know this one?\n\n#chess #checkmate #chesspuzzle",
+  "tags": "chess, chess shorts, checkmate, chess puzzle, hook mate, chess tactics, chess tips",
+  "ig": "Two queens against a rook and knight. White to move. Who wins? Did you know this one?\n\n#chess #checkmate #chesspuzzle #chesstactics #chesstips",
+  "slot_dubai": "2026-12-15 16:45",
+  "youtube": true
+ }
+}
