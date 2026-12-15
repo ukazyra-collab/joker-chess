@@ -1,0 +1,46 @@
+{
+ "RK14": {
+  "title": "Corner or Center? The ROOK Doesn't Care 🤯 #shorts",
+  "desc": "On an empty board a rook attacks 14 squares from every square: 7 along its row and 7 along its file. A knight has 8 in the center and only 2 in the corner, a bishop 13 and 7, a queen 27 and 21.\n\nDid you know this one?\n\n#chess #chessfacts #chesstips",
+  "tags": "chess, chess shorts, chess facts, rook, chess pieces, chess tips",
+  "ig": "A rook in the corner sees as much as in the center. Did you know this one?\n\n#chess #chessfacts #chesstips #rook #chesspuzzle",
+  "slot_dubai": "2026-12-16 08:45",
+  "youtube": true
+ },
+ "P5Q": {
+  "title": "Five pawns against a queen. Who wins? #shorts",
+  "desc": "1.e6? Qe7+ only draws. 1.g7! wins: 1...Qd2+ 2.Kg6 Qxd5 3.Kh7 Qd7 4.Kh8, the king hides in the corner, 4...Qxf5 5.g8=Q+. Stockfish: 1.g7 is the only winning move.\n\nDid you know this one?\n\n#chess #chessendgame #chesspuzzle",
+  "tags": "chess, chess shorts, chess endgame, pawns vs queen, chess puzzle, chess tactics, chess tips",
+  "ig": "Five pawns against a queen. Who wins? Did you know this one?\n\n#chess #chessendgame #chesspuzzle #chesstactics #chesstips",
+  "slot_dubai": "2026-12-16 10:45",
+  "youtube": true,
+  "instagram": false,
+  "video_from": "meta39.json (open-loop rebuild, 12 Dec)"
+ },
+ "FQTD": {
+  "title": "Taking This QUEEN Only Draws 😳 #shorts",
+  "desc": "1.Qxc4?? is stalemate: the queen on c4 covers g8, the king on h6 covers g7 and h7, and Black has nothing else to move. 1.Qg7# instead: the king guards the queen. Tablebase: 1.Qg7# is the only winning move.\n\nSend this to someone who takes every queen.\n\n#chess #stalemate #checkmate",
+  "tags": "chess, chess shorts, stalemate, checkmate, chess puzzle, chess endgame, chess tips",
+  "ig": "Take this queen, and it's a draw. Send this to someone who takes every queen.\n\n#chess #stalemate #checkmate #chessendgame #chesstips",
+  "slot_dubai": "2026-12-16 12:45",
+  "youtube": true
+ },
+ "KNPC": {
+  "title": "One knight draws against a whole army. #shorts",
+  "desc": "Black threatens mate in one (1...Qe1# or 1...Rc1#), so White checks: 1.Nf7+ Kg8 2.Nh6+ Kh8 3.Nf7+, and the checks never end. The bishop on f8, the knight on g7 and the pawn on h7 box the king in, and nothing can take the knight. Stockfish: every other White move loses.\n\nDid you know this one?\n\n#chess #chesspuzzle #chesstactics",
+  "tags": "chess, chess shorts, perpetual check, chess puzzle, knight, chess tactics, chess tips",
+  "ig": "One knight draws against a whole army. Did you know this one?\n\n#chess #chesspuzzle #chesstactics #knight #chesstips",
+  "slot_dubai": "2026-12-16 14:45",
+  "youtube": true
+ },
+ "B2SD": {
+  "title": "Two whole bishops up, and it's a draw. #shorts",
+  "desc": "Both white bishops stand on light squares, so they can never check a king on a dark square, and no series of legal moves can end in checkmate: a dead position, drawn at once (FIDE Laws 5.2.2). With one bishop on each colour, White wins.\n\nSend this to someone who thinks two bishops always win.\n\n#chess #chessrules #chessfacts",
+  "tags": "chess, chess shorts, chess rules, dead position, bishops, draw, chess facts",
+  "ig": "Two whole bishops up, and it's a draw. Why? Send this to someone who thinks two bishops always win.\n\n#chess #chessrules #chessfacts #chessendgame #chesstips",
+  "slot_dubai": "2026-12-16 16:45",
+  "youtube": true,
+  "instagram": false,
+  "video_from": "meta39.json (open-loop rebuild, 12 Dec)"
+ }
+}
